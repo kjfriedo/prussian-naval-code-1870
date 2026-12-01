@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Reproduction tests. Run from the repository root:  python3 tests/test_reproduction.py
+(no pytest needed; numpy and wordfreq are required for the Viterbi test)."""
+import os
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+
+from letter_cipher import run                      # noqa: E402
+from verify_heldt_2318_317 import CANDIDATE, READING, enc  # noqa: E402
+
+PUBLISHED = ("seitmeinemletztenberichtuberarmirungistfleissigweitrgearbeitetworden"
+             "morgenwerdenseefrontennochmalsschiessenbesatzungenvollstaendigbau"
+             "einerneuenredouteoberhalbjaegerberginaussichtgenommen")
+
+
+def test_candidate_is_published_text():
+    assert CANDIDATE == PUBLISHED
+
+
+def test_candidate_counts():
+    rd = READING.replace(' ', '')
+    ce = enc(CANDIDATE)
+    assert len(rd) == len(ce) == 186
+    fills = sum(r == '?' for r in rd)
+    subs = sum(r != '?' and r != c for r, c in zip(rd, ce))
+    assert (subs, fills) == (18, 16), (subs, fills)
+
+
+def test_candidate_round_trip():
+    ct = enc(CANDIDATE)
+    groups = ' '.join(ct[i:i + 4] for i in range(0, len(ct), 4))
+    assert run('ROMA', 1, groups).replace(' ', '') == CANDIDATE
+
+
+def test_letter_cipher_grouping():
+    # L1 (ROVER) must keep its 5-letter groups; regrouping by 4 breaks it
+    assert run('ROVER', -1, 'tokmk rwilr ijzcn zzgkv') == 'capit ainha rveyw illge'
+    assert run('ROVER', -1, 'tokmkrwilrijzcnzzgkv', continuous=True) == 'capitainharveywillge'
+    assert run('ROVER', -1, 'tokm krwi lrij zcnz zgkv').replace(' ', '') != 'capitainharveywillge'
+
+
+def test_viterbi_reaches_candidate():
+    r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py')],
+                       capture_output=True, text=True)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert 'candidate reachable under the confusion model: OK' in r.stdout
+
+
+if __name__ == '__main__':
+    fails = 0
+    for name, fn in sorted(globals().items()):
+        if name.startswith('test_') and callable(fn):
+            try:
+                fn()
+                print('PASS', name)
+            except AssertionError as e:
+                fails += 1
+                print('FAIL', name, e)
+    sys.exit(1 if fails else 0)

@@ -56,7 +56,7 @@ Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Of
   - Station → Berlin: `C = P − K`, so decrypt with `P = C + K`. Observed in Jachmann's dispatch 4332 (RM 1/2318, sheets 37 + 41 + 39; filed 30 Jul, forwarded 31 Jul 1870, 2:20), Heldt's RM 1/2318/317 (1 Aug) and Heldt's dispatch L2 (6 Aug).
   - JMOA = −ROMA.
 - **Handwriting confusions** met so far: I/J, I/S, C/E/O, A/U/Q/O, R/K/S/B, S/T, D/B, H/N, F/I.
-- `scripts/viterbi_heldt_2318_317.py` is an **exploratory** trigram search; it does **not** reproduce the published Heldt text (its confusion table excludes S/T, O/C, T/S, D/B). The published text is checked by `scripts/verify_heldt_2318_317.py`, which separates reading, margin decipherment and candidate.
+- `scripts/viterbi_heldt_2318_317.py` is an exact (unpruned) trigram Viterbi search over the documented confusion table. All 18 substitutions of the published candidate are now permitted by that table, but the automatic optimum still differs from the candidate in 30 of 186 positions (score −554 vs −610 at penalty 3): a letter-trigram model alone cannot recover words such as *Seefronten*; the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
 
 ```
 python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
@@ -78,7 +78,8 @@ scripts/letter_cipher.py      ROMA/ROVER encryption/decryption
 scripts/check_alphabetic_order.py   one-part-code check: adjacent drops, all pairwise inversions, LIS
 scripts/verify_heldt_2318_317.py    arithmetic check of the Heldt 2318/317 candidate
 requirements.txt                    versions for the Viterbi script (numpy, wordfreq)
-scripts/viterbi_heldt_2318_317.py   exploratory Viterbi search (does not reproduce the final text)
+scripts/viterbi_heldt_2318_317.py   exact Viterbi search + reachability/agreement check against the candidate
+tests/test_reproduction.py          reproduction tests (python3 tests/test_reproduction.py)
 ```
 
 ## Open questions
