@@ -91,4 +91,4 @@ Author: Jozef Krajčovič (kjfriedo).
 ## License
 
 - Code (`scripts/`): [MIT](LICENSE)
-- Data and documentation (`data/`, `docs/`, this README): [CC BY 4.0](LICENSE-DATA.md)
+- Data and documentation (`data/`, `docs/`, this README): [CC BY-NC 4.0](LICENSE-DATA.md)
