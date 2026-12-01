@@ -60,14 +60,21 @@ Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Of
   - `wordfreq` – modern German word list with word junctions;
   - `eltec` – running text of **21 German novels 1850–1895 in historical orthography** (~16.6 million letters) from ELTeC-deu, selected and normalised reproducibly by `scripts/corpus_eltec.py` (downloaded on first use, pinned commit; not stored in this repository).
 
-  Agreement of the automatic optimum with the published candidate (of 186 letters; best penalty per row):
+  - `telegraph` – military German of 1870/71: v. Friedenthal, *Kriegs-Depeschen aus den Jahren 1870/71* (~200 official war telegrams) and Verdy du Vernois, *Im Großen Hauptquartier 1870/71* (1896); ~0.56 million letters, cleaned OCR in `data/corpus/` (public domain);
+  - `mixed` – `eltec` plus `telegraph` weighted by `--mix-weight`.
+
+  The decrypted naval dispatches themselves are not used for training.
+
+  Agreement of the automatic optimum with the published candidate (of 186 letters; best penalty per cell):
 
   | source | order 3 | order 4 | order 5 | order 6 |
   |---|---|---|---|---|
   | wordfreq | 158 | 160 | 160 | 142 |
-  | eltec (1850–1895) | | 160 | **166** (penalty 6) | 163 |
+  | eltec (novels 1850–1895) | | 160 | **166** | 163 |
+  | telegraph (war telegrams + memoir 1870/71) | | 159 | **166** | |
+  | mixed (eltec + telegraph ×10 / ×30) | | 160 | 165 / 166 | 161 / 163 |
 
-  The 19th-century corpus helps at higher orders: the 5-gram model recovers *fleissig*, *gearbeitet*, *Redoute*, *oberhalb Jägerberg* correctly. The centre of the dispatch is still not recovered (*derden icefrossen nochmals soliessen* for *werden Seefronten nochmals schiessen*): the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
+  Period text helps (the 5-gram models recover *fleissig*, *gearbeitet worden*, *Redoute*, *oberhalb Jägerberg*), but all 19th-century sources level off at 166/186. The centre of the dispatch is never recovered (best: *derden desfrossen nochmala sowie fuer desatzung*, for *werden Seefronten nochmals schiessen Besatzungen*): at this density of doubtful letters a letter model cannot decide between readings, and the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
 
 ```
 python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
@@ -91,6 +98,7 @@ scripts/verify_heldt_2318_317.py    arithmetic check of the Heldt 2318/317 candi
 requirements.txt                    versions for the Viterbi script (numpy, wordfreq)
 scripts/ngram_model.py              German letter models: dense 3-/4-gram, sparse 5-/6-gram (Witten-Bell)
 scripts/corpus_eltec.py             19th-century training corpus (ELTeC-deu, 1850-1895, CC BY 4.0)
+scripts/corpus_telegraph.py         1870/71 military corpus (data/corpus/, public domain)
 scripts/viterbi_heldt_2318_317.py   Viterbi search (order 3-6) + reachability/agreement check
 tests/test_reproduction.py          reproduction tests (python3 tests/test_reproduction.py)
 ```

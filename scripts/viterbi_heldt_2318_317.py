@@ -23,7 +23,7 @@ contemporary margin decipherment and is NOT expected to equal the Viterbi optimu
 Exit status 0 = candidate reachable under the confusion model, 1 = not reachable.
 
 Requirements: see requirements.txt (numpy, wordfreq).
-Usage: python3 viterbi_heldt_2318_317.py [--source wordfreq|eltec] [--order 3|4|5|6] [--beam 200000] [--penalty 3.0] [--illegible 1.0]
+Usage: python3 viterbi_heldt_2318_317.py [--source wordfreq|eltec|telegraph|mixed] [--mix-weight 10] [--order 3|4|5|6] [--beam 200000] [--penalty 3.0] [--illegible 1.0]
 """
 import argparse
 import os
@@ -160,7 +160,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--order', type=int, default=4, choices=(3, 4, 5, 6))
     ap.add_argument('--beam', type=int, default=200000)
-    ap.add_argument('--source', default='wordfreq', choices=('wordfreq', 'eltec'))
+    ap.add_argument('--source', default='wordfreq', choices=('wordfreq', 'eltec', 'telegraph', 'mixed'))
+    ap.add_argument('--mix-weight', type=float, default=10.0)
     ap.add_argument('--penalty', type=float, default=3.0)
     ap.add_argument('--illegible', type=float, default=1.0)
     a = ap.parse_args()
@@ -168,7 +169,8 @@ def main():
     reading = READING.replace(' ', '')
     conf = confusions()
     opts = options(reading, conf, a.penalty, a.illegible)
-    M = build(a.order, source=a.source) if a.order <= 4 else SparseNgram(a.order, source=a.source)
+    M = (build(a.order, source=a.source, mix_weight=a.mix_weight) if a.order <= 4
+         else SparseNgram(a.order, source=a.source, mix_weight=a.mix_weight))
 
     if a.order <= 4:
         auto, auto_score = viterbi(opts, M)
@@ -180,7 +182,7 @@ def main():
     cand_score = path_score(CANDIDATE, opts, M)
     agree = sum(x == y for x, y in zip(auto, CANDIDATE))
 
-    print(f'model     : {a.source}, order {a.order}, penalty {a.penalty}, illegible {a.illegible}')
+    print(f'model     : {a.source}' + (f' (weight {a.mix_weight})' if a.source == 'mixed' else '') + f', order {a.order}, penalty {a.penalty}, illegible {a.illegible}')
     print('search    : ' + ('EXACT' if not pruned else
           f'APPROXIMATE (beam {a.beam}; pruned at {len(pruned)} positions: groups '
           + ','.join(sorted({str(i // 4 + 1) for i in pruned}, key=int)) + ')'))

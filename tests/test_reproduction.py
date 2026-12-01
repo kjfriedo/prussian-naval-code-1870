@@ -77,6 +77,12 @@ def test_eltec_corpus_if_cached():
     assert m.score('seefrontennochmalsschiessen') > m.score('icefronsennochmaldsodietder')
 
 
+def test_telegraph_corpus():
+    from corpus_telegraph import text_path
+    lens = [len(l) - 1 for l in open(text_path())]
+    assert lens == [108201, 453385], lens
+
+
 def test_viterbi_reaches_candidate():
     for order in ('3', '4'):
         r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py'),
