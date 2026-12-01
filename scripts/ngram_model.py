@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""German letter n-gram models (orders 3 and 4) for the 1870 decryption scripts.
+"""German letter n-gram models for the 1870 decryption scripts.
+
+  build(order)         dense numpy model, orders 3 and 4 (fast, exact Viterbi)
+  SparseNgram(order)   sparse model for any order 3..6 (5-gram, 6-gram);
+                       interpolated with all lower orders (Witten-Bell)
 
 Text is lower-case a-z without spaces (ä->ae, ö->oe, ü->ue, ß->ss), as in the
 telegrams. Counts come from wordfreq word frequencies plus word junctions
@@ -61,6 +65,71 @@ def build(order=4, n_words=100000, n_junction=400):
     return np.log(P)
 
 
+class SparseNgram:
+    """Letter n-gram model stored as dictionaries of observed n-grams.
+
+    Smoothing: interpolated Witten-Bell, recursively down to the unigram,
+
+        P(d | h) = (c(h d) + T(h) * P(d | h')) / (c(h) + T(h))
+
+    where h' is h without its oldest letter, c are weighted counts and T(h) the
+    number of distinct letters seen after h. Every letter keeps a non-zero
+    probability. logp() results are cached.
+    """
+
+    SCALE = 1e8   # word frequencies -> pseudo token counts (Witten-Bell needs counts)
+
+    def __init__(self, order=6, n_words=100000, n_junction=400):
+        if not 1 <= order <= 8:
+            raise ValueError('order must be 1..8')
+        self.order = order
+        self.counts = [dict() for _ in range(order + 1)]   # counts[k][str of length k]
+        for s, f in _texts(n_words, n_junction):
+            for k in range(1, order + 1):
+                ck = self.counts[k]
+                for i in range(len(s) - k + 1):
+                    g = s[i:i + k]
+                    ck[g] = ck.get(g, 0.0) + f * self.SCALE
+        # history statistics: total count and number of distinct followers
+        self.hist = [dict() for _ in range(order)]           # hist[k][h] = (c(h), T(h))
+        for k in range(1, order + 1):
+            hk = self.hist[k - 1]
+            for g, c in self.counts[k].items():
+                h = g[:-1]
+                tot, typ = hk.get(h, (0.0, 0))
+                hk[h] = (tot + c, typ + 1)
+        uni_total = sum(self.counts[1].values())
+        self.uni = {chr(97 + i): (self.counts[1].get(chr(97 + i), 0.0) + 1e-9) / (uni_total + 26e-9)
+                    for i in range(26)}
+        self._cache = {}
+
+    def prob(self, h, d):
+        """P(d | h), h a string of length <= order-1"""
+        key = (h, d)
+        c = self._cache.get(key)
+        if c is not None:
+            return c
+        if not h:
+            p = self.uni[d]
+        else:
+            lower = self.prob(h[1:], d)
+            st = self.hist[len(h)].get(h)
+            if st is None:
+                p = lower
+            else:
+                tot, typ = st
+                p = (self.counts[len(h) + 1].get(h + d, 0.0) + typ * lower) / (tot + typ)
+        self._cache[key] = p
+        return p
+
+    def logp(self, h, d):
+        return float(np.log(self.prob(h[-(self.order - 1):] if self.order > 1 else '', d)))
+
+    def score(self, text):
+        return sum(self.logp(text[max(0, i - self.order + 1):i], text[i])
+                   for i in range(self.order - 1, len(text)))
+
+
 def score(text, model):
     """log-probability of a lower-case a-z string under the model"""
     order = model.ndim
@@ -69,6 +138,11 @@ def score(text, model):
 
 
 if __name__ == '__main__':
+    texts = ('seefrontennochmalsschiessen', 'icefronsennochmaldsodietder')
     m = build(4)
-    for t in ('seefrontennochmalsschiessen', 'icefronsennochmaldsodietder'):
-        print(f'{t:32s} {score(t, m) / (len(t) - 3):7.3f} per letter')
+    for t in texts:
+        print(f'dense  4 {t:30s} {score(t, m) / (len(t) - 3):7.3f} per letter')
+    for order in (5, 6):
+        sm = SparseNgram(order)
+        for t in texts:
+            print(f'sparse {order} {t:30s} {sm.score(t) / (len(t) - order + 1):7.3f} per letter')

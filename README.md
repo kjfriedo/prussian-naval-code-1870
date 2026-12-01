@@ -56,7 +56,16 @@ Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Of
   - Station → Berlin: `C = P − K`, so decrypt with `P = C + K`. Observed in Jachmann's dispatch 4332 (RM 1/2318, sheets 37 + 41 + 39; filed 30 Jul, forwarded 31 Jul 1870, 2:20), Heldt's RM 1/2318/317 (1 Aug) and Heldt's dispatch L2 (6 Aug).
   - JMOA = −ROMA.
 - **Handwriting confusions** met so far: I/J, I/S, C/E/O, A/U/Q/O, R/K/S/B, S/T, D/B, H/N, F/I.
-- `scripts/viterbi_heldt_2318_317.py` is an exact (unpruned, numpy-vectorised) Viterbi search over the documented confusion table, using the letter **tetragram** model of `scripts/ngram_model.py` (interpolated with lower orders; `--order 3` gives the trigram model). All 18 substitutions of the published candidate are permitted. The automatic optimum agrees with the candidate in **160 of 186** positions with tetragrams (158 with trigrams; penalty 3). The remaining differences (e.g. *derden iceflossen* for *werden Seefronten*) show that a letter model alone cannot recover the text: the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
+- `scripts/viterbi_heldt_2318_317.py` searches over the documented confusion table with German letter models from `scripts/ngram_model.py`: orders 3–4 as dense numpy arrays (exact search), orders 5–6 as sparse Witten-Bell models (search over reachable states; reported as APPROXIMATE when the 8 consecutive illegible letters of groups 30–31 exceed the beam). All 18 substitutions of the published candidate are permitted. Agreement of the automatic optimum with the candidate (of 186 letters):
+
+  | model | penalty 3 | penalty 6 | penalty 10 | run time |
+  |---|---|---|---|---|
+  | trigram | 158 | | | 3 s |
+  | tetragram | **160** | | | 4 s |
+  | 5-gram | 147 | 155 | **160** | 45 s |
+  | 6-gram | 142 | | | 90 s |
+
+  Higher orders do not help: the model is built from a word list, not from running 19th-century text, so 5- and 6-grams mostly memorise single words and punish telegraphic forms (*weitr*, *uber*) and unseen word junctions. None of the models recovers *werden Seefronten nochmals schiessen*; the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
 
 ```
 python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
@@ -78,8 +87,8 @@ scripts/letter_cipher.py      ROMA/ROVER encryption/decryption
 scripts/check_alphabetic_order.py   one-part-code check: adjacent drops, all pairwise inversions, LIS
 scripts/verify_heldt_2318_317.py    arithmetic check of the Heldt 2318/317 candidate
 requirements.txt                    versions for the Viterbi script (numpy, wordfreq)
-scripts/ngram_model.py              German letter tri-/tetragram models (wordfreq, interpolated)
-scripts/viterbi_heldt_2318_317.py   exact Viterbi search (order 3/4) + reachability/agreement check
+scripts/ngram_model.py              German letter models: dense 3-/4-gram, sparse 5-/6-gram (Witten-Bell)
+scripts/viterbi_heldt_2318_317.py   Viterbi search (order 3-6) + reachability/agreement check
 tests/test_reproduction.py          reproduction tests (python3 tests/test_reproduction.py)
 ```
 

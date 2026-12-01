@@ -3,13 +3,16 @@
 BArch RM 1/2318/317 (ROMA, P = C + K, A = 0).
 
 What the script does
-  1. builds a German letter n-gram model (ngram_model.py; default order 4 =
-     tetragram, --order 3 for trigram), deterministic for a given wordfreq version;
+  1. builds a German letter n-gram model (ngram_model.py): orders 3-4 as dense
+     numpy arrays, orders 5-6 as sparse Witten-Bell models; deterministic for a
+     given wordfreq version;
   2. for every cipher position allows the read letter plus its known handwriting
      confusions (table CONFUSIONS, symmetric) - each confusion costs PENALTY;
      an illegible position ('?') allows all 26 letters at cost ILLEGIBLE;
-  3. runs an EXACT Viterbi search over (order-1)-letter states, vectorised in
-     numpy (no beam pruning);
+  3. runs a Viterbi search over (order-1)-letter states: orders 3-4 exact and
+     vectorised in numpy; orders 5-6 sparse over reachable states only, exact
+     unless the number of states exceeds --beam (then the run is reported as
+     APPROXIMATE, with the positions where pruning happened);
   4. compares the result with the published candidate (verify_heldt_2318_317.py):
        - reachability: is every candidate letter allowed by the confusion model?
        - agreement: how many positions of the automatic result equal the candidate?
@@ -20,7 +23,7 @@ contemporary margin decipherment and is NOT expected to equal the Viterbi optimu
 Exit status 0 = candidate reachable under the confusion model, 1 = not reachable.
 
 Requirements: see requirements.txt (numpy, wordfreq).
-Usage: python3 viterbi_heldt_2318_317.py [--order 4] [--penalty 3.0] [--illegible 1.0]
+Usage: python3 viterbi_heldt_2318_317.py [--order 3|4|5|6] [--beam 200000] [--penalty 3.0] [--illegible 1.0]
 """
 import argparse
 import os
@@ -29,7 +32,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ngram_model import build  # noqa: E402
+from ngram_model import SparseNgram, build  # noqa: E402
 from verify_heldt_2318_317 import CANDIDATE, K, READING  # noqa: E402
 
 # Handwriting confusions observed in the 1870 letter dispatches (4332, L2, 2318/317).
@@ -103,9 +106,47 @@ def viterbi(opts, M):
     return ''.join(chr(97 + x) for x in letters), best
 
 
+def viterbi_sparse(opts, M, beam):
+    """Viterbi over reachable states (strings of the last order-1 letters).
+    Returns (plain, score, pruned_positions)."""
+    n_ctx = M.order - 1
+    states = {'': (0.0, None)}            # state -> (score, backpointer index)
+    history = []                           # per position: list of (state, prev_state)
+    pruned = []
+    for i, o in enumerate(opts):
+        nxt = {}
+        for st, (sc, _) in states.items():
+            for p, (_, cost) in o.items():
+                v = sc + cost + (M.logp(st, p) if len(st) >= n_ctx else 0.0)
+                ns = (st + p)[-n_ctx:]
+                cur = nxt.get(ns)
+                if cur is None or cur[0] < v:
+                    nxt[ns] = (v, st)
+        if len(nxt) > beam:
+            pruned.append(i)
+            nxt = dict(sorted(nxt.items(), key=lambda kv: -kv[1][0])[:beam])
+        history.append({k: v[1] for k, v in nxt.items()})
+        states = nxt
+    st = max(states, key=lambda k: states[k][0])
+    best = states[st][0]
+    letters = []
+    for i in range(len(opts) - 1, -1, -1):
+        letters.append(st[-1])
+        st = history[i][st]
+    return ''.join(reversed(letters)), best, pruned
+
+
 def path_score(plain, opts, M):
-    order = M.ndim
     sc = 0.0
+    if isinstance(M, SparseNgram):
+        for i, p in enumerate(plain):
+            if p not in opts[i]:
+                return None
+            sc += opts[i][p][1]
+            if i >= M.order - 1:
+                sc += M.logp(plain[i - M.order + 1:i], p)
+        return sc
+    order = M.ndim
     for i, p in enumerate(plain):
         if p not in opts[i]:
             return None
@@ -117,7 +158,8 @@ def path_score(plain, opts, M):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--order', type=int, default=4, choices=(3, 4))
+    ap.add_argument('--order', type=int, default=4, choices=(3, 4, 5, 6))
+    ap.add_argument('--beam', type=int, default=200000)
     ap.add_argument('--penalty', type=float, default=3.0)
     ap.add_argument('--illegible', type=float, default=1.0)
     a = ap.parse_args()
@@ -125,15 +167,22 @@ def main():
     reading = READING.replace(' ', '')
     conf = confusions()
     opts = options(reading, conf, a.penalty, a.illegible)
-    M = build(a.order)
+    M = build(a.order) if a.order <= 4 else SparseNgram(a.order)
 
-    auto, auto_score = viterbi(opts, M)
+    if a.order <= 4:
+        auto, auto_score = viterbi(opts, M)
+        pruned = []
+    else:
+        auto, auto_score, pruned = viterbi_sparse(opts, M, a.beam)
     unreachable = [(i, reading[i], CANDIDATE[i]) for i in range(len(reading))
                    if CANDIDATE[i] not in opts[i]]
     cand_score = path_score(CANDIDATE, opts, M)
     agree = sum(x == y for x, y in zip(auto, CANDIDATE))
 
     print(f'model     : order {a.order}, penalty {a.penalty}, illegible {a.illegible}')
+    print('search    : ' + ('EXACT' if not pruned else
+          f'APPROXIMATE (beam {a.beam}; pruned at {len(pruned)} positions: groups '
+          + ','.join(sorted({str(i // 4 + 1) for i in pruned}, key=int)) + ')'))
     print('automatic :', auto)
     print('candidate :', CANDIDATE)
     print('diff      :', ''.join('.' if x == y else '^' for x, y in zip(auto, CANDIDATE)))

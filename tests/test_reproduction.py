@@ -54,6 +54,16 @@ def test_ngram_model_normalised():
     assert score('seefrontennochmalsschiessen', m4) > score('icefronsennochmaldsodietder', m4)
 
 
+def test_sparse_ngram_normalised():
+    from ngram_model import SparseNgram
+    for order in (5, 6):
+        m = SparseNgram(order, n_words=5000, n_junction=50)
+        for h in ('', 'sch', 'ertig', 'xqzjv'):
+            h = h[-(order - 1):]
+            total = sum(m.prob(h, chr(97 + i)) for i in range(26))
+            assert abs(total - 1.0) < 1e-9, (order, h, total)
+
+
 def test_viterbi_reaches_candidate():
     for order in ('3', '4'):
         r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py'),
