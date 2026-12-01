@@ -56,16 +56,18 @@ Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Of
   - Station → Berlin: `C = P − K`, so decrypt with `P = C + K`. Observed in Jachmann's dispatch 4332 (RM 1/2318, sheets 37 + 41 + 39; filed 30 Jul, forwarded 31 Jul 1870, 2:20), Heldt's RM 1/2318/317 (1 Aug) and Heldt's dispatch L2 (6 Aug).
   - JMOA = −ROMA.
 - **Handwriting confusions** met so far: I/J, I/S, C/E/O, A/U/Q/O, R/K/S/B, S/T, D/B, H/N, F/I.
-- `scripts/viterbi_heldt_2318_317.py` searches over the documented confusion table with German letter models from `scripts/ngram_model.py`: orders 3–4 as dense numpy arrays (exact search), orders 5–6 as sparse Witten-Bell models (search over reachable states; reported as APPROXIMATE when the 8 consecutive illegible letters of groups 30–31 exceed the beam). All 18 substitutions of the published candidate are permitted. Agreement of the automatic optimum with the candidate (of 186 letters):
+- `scripts/viterbi_heldt_2318_317.py` searches over the documented confusion table with German letter models from `scripts/ngram_model.py`: orders 3–4 as dense numpy arrays (exact search), orders 5–6 as sparse Witten-Bell models (search over reachable states; reported as APPROXIMATE when the 8 consecutive illegible letters of groups 30–31 exceed the beam). Two training sources (`--source`):
+  - `wordfreq` – modern German word list with word junctions;
+  - `eltec` – running text of **21 German novels 1850–1895 in historical orthography** (~16.6 million letters) from ELTeC-deu, selected and normalised reproducibly by `scripts/corpus_eltec.py` (downloaded on first use, pinned commit; not stored in this repository).
 
-  | model | penalty 3 | penalty 6 | penalty 10 | run time |
+  Agreement of the automatic optimum with the published candidate (of 186 letters; best penalty per row):
+
+  | source | order 3 | order 4 | order 5 | order 6 |
   |---|---|---|---|---|
-  | trigram | 158 | | | 3 s |
-  | tetragram | **160** | | | 4 s |
-  | 5-gram | 147 | 155 | **160** | 45 s |
-  | 6-gram | 142 | | | 90 s |
+  | wordfreq | 158 | 160 | 160 | 142 |
+  | eltec (1850–1895) | | 160 | **166** (penalty 6) | 163 |
 
-  Higher orders do not help: the model is built from a word list, not from running 19th-century text, so 5- and 6-grams mostly memorise single words and punish telegraphic forms (*weitr*, *uber*) and unseen word junctions. None of the models recovers *werden Seefronten nochmals schiessen*; the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
+  The 19th-century corpus helps at higher orders: the 5-gram model recovers *fleissig*, *gearbeitet*, *Redoute*, *oberhalb Jägerberg* correctly. The centre of the dispatch is still not recovered (*derden icefrossen nochmals soliessen* for *werden Seefronten nochmals schiessen*): the candidate rests on the contemporary margin decipherment. `scripts/verify_heldt_2318_317.py` separates reading, margin text and candidate and lists every emendation.
 
 ```
 python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
@@ -88,6 +90,7 @@ scripts/check_alphabetic_order.py   one-part-code check: adjacent drops, all pai
 scripts/verify_heldt_2318_317.py    arithmetic check of the Heldt 2318/317 candidate
 requirements.txt                    versions for the Viterbi script (numpy, wordfreq)
 scripts/ngram_model.py              German letter models: dense 3-/4-gram, sparse 5-/6-gram (Witten-Bell)
+scripts/corpus_eltec.py             19th-century training corpus (ELTeC-deu, 1850-1895, CC BY 4.0)
 scripts/viterbi_heldt_2318_317.py   Viterbi search (order 3-6) + reachability/agreement check
 tests/test_reproduction.py          reproduction tests (python3 tests/test_reproduction.py)
 ```
@@ -106,6 +109,10 @@ tests/test_reproduction.py          reproduction tests (python3 tests/test_repro
 Images are not included in this repository. They can be viewed in the Bundesarchiv portal *invenio* (BArch RM 1/…) and in PA AA *invenio*. Cite as **BArch RM 1/1887** and so on.
 
 Author: Jozef Krajčovič (kjfriedo).
+
+## Third-party data
+
+The `eltec` letter model is trained on ELTeC-deu (COST Action CA16204 *Distant Reading for European Literary History*), https://github.com/COST-ELTeC/ELTeC-deu, licensed CC BY 4.0. The corpus is downloaded by the script and is not redistributed here.
 
 ## License
 

@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """German letter n-gram models for the 1870 decryption scripts.
 
-  build(order)         dense numpy model, orders 3 and 4 (fast, exact Viterbi)
-  SparseNgram(order)   sparse model for any order 3..6 (5-gram, 6-gram);
-                       interpolated with all lower orders (Witten-Bell)
+  build(order)                    dense numpy model from wordfreq, orders 3 and 4
+  build(order, source='eltec')    dense model from 19th-century novels (corpus_eltec.py)
+  SparseNgram(order, source=...)  sparse model for any order 3..6 (5-gram, 6-gram),
+                                  interpolated with all lower orders (Witten-Bell)
+
+Sources: 'wordfreq' (modern word list + word junctions) or 'eltec' (running
+text of 21 German novels 1850-1895 in historical orthography, ~16.6 M letters).
 
 Text is lower-case a-z without spaces (ä->ae, ö->oe, ü->ue, ß->ss), as in the
 telegrams. Counts come from wordfreq word frequencies plus word junctions
@@ -41,9 +45,36 @@ def _texts(n_words, n_junction):
             yield w1[-3:] + w2[:3], f1 * f2 / s_head ** 2 * s_all
 
 
-def build(order=4, n_words=100000, n_junction=400):
+def _text_counts(path, order):
+    """n-gram counts of a normalised a-z text file (lines are separate texts)"""
+    counts = [dict() for _ in range(order + 1)]
+    for line in open(path):
+        a = np.frombuffer(line.strip().encode(), dtype=np.uint8).astype(np.int64) - 97
+        for k in range(1, order + 1):
+            if len(a) < k:
+                continue
+            code = np.zeros(len(a) - k + 1, dtype=np.int64)
+            for j in range(k):
+                code = code * 26 + a[j:len(a) - k + 1 + j]
+            u, c = np.unique(code, return_counts=True)
+            ck = counts[k]
+            for x, n in zip(u.tolist(), c.tolist()):
+                g = ''.join(chr(97 + (x // 26 ** (k - 1 - j)) % 26) for j in range(k))
+                ck[g] = ck.get(g, 0.0) + n
+    return counts
+
+
+def build(order=4, n_words=100000, n_junction=400, source='wordfreq'):
     if order not in (3, 4):
         raise ValueError('order must be 3 or 4')
+    if source == 'eltec':                         # same smoothing as SparseNgram
+        sm = SparseNgram(order, source='eltec')
+        M = np.zeros((26,) * order)
+        for idx in np.ndindex(*(26,) * (order - 1)):
+            h = ''.join(chr(97 + i) for i in idx)
+            for d in range(26):
+                M[idx + (d,)] = sm.prob(h, chr(97 + d))
+        return np.log(M)
     counts = [np.zeros((26,) * k) for k in range(1, order + 1)]
     for s, f in _texts(n_words, n_junction):
         idx = [ord(c) - 97 for c in s]
@@ -79,17 +110,26 @@ class SparseNgram:
 
     SCALE = 1e8   # word frequencies -> pseudo token counts (Witten-Bell needs counts)
 
-    def __init__(self, order=6, n_words=100000, n_junction=400):
+    def __init__(self, order=6, n_words=100000, n_junction=400, source='wordfreq'):
         if not 1 <= order <= 8:
             raise ValueError('order must be 1..8')
         self.order = order
-        self.counts = [dict() for _ in range(order + 1)]   # counts[k][str of length k]
-        for s, f in _texts(n_words, n_junction):
-            for k in range(1, order + 1):
-                ck = self.counts[k]
-                for i in range(len(s) - k + 1):
-                    g = s[i:i + k]
-                    ck[g] = ck.get(g, 0.0) + f * self.SCALE
+        self.source = source
+        if source == 'eltec':
+            import os, sys
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from corpus_eltec import text_path
+            self.counts = _text_counts(text_path(), order)
+        elif source == 'wordfreq':
+            self.counts = [dict() for _ in range(order + 1)]   # counts[k][str of length k]
+            for s, f in _texts(n_words, n_junction):
+                for k in range(1, order + 1):
+                    ck = self.counts[k]
+                    for i in range(len(s) - k + 1):
+                        g = s[i:i + k]
+                        ck[g] = ck.get(g, 0.0) + f * self.SCALE
+        else:
+            raise ValueError("source must be 'wordfreq' or 'eltec'")
         # history statistics: total count and number of distinct followers
         self.hist = [dict() for _ in range(order)]           # hist[k][h] = (c(h), T(h))
         for k in range(1, order + 1):
@@ -139,10 +179,11 @@ def score(text, model):
 
 if __name__ == '__main__':
     texts = ('seefrontennochmalsschiessen', 'icefronsennochmaldsodietder')
-    m = build(4)
-    for t in texts:
-        print(f'dense  4 {t:30s} {score(t, m) / (len(t) - 3):7.3f} per letter')
-    for order in (5, 6):
-        sm = SparseNgram(order)
+    for src in ('wordfreq', 'eltec'):
+        m = build(4, source=src)
         for t in texts:
-            print(f'sparse {order} {t:30s} {sm.score(t) / (len(t) - order + 1):7.3f} per letter')
+            print(f'{src:8s} dense  4 {t:30s} {score(t, m) / (len(t) - 3):7.3f} per letter')
+        for order in (5, 6):
+            sm = SparseNgram(order, source=src)
+            for t in texts:
+                print(f'{src:8s} sparse {order} {t:30s} {sm.score(t) / (len(t) - order + 1):7.3f} per letter')

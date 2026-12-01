@@ -64,6 +64,19 @@ def test_sparse_ngram_normalised():
             assert abs(total - 1.0) < 1e-9, (order, h, total)
 
 
+def test_eltec_corpus_if_cached():
+    """runs only when the ELTeC corpus is already in the cache (needs git + network otherwise)"""
+    from corpus_eltec import CACHE, COMMIT, YEARS
+    path = os.path.join(CACHE, f'eltec-deu-{YEARS[0]}-{YEARS[1]}-{COMMIT[:8]}.txt')
+    if not os.path.exists(path):
+        print('  (skipped: run scripts/corpus_eltec.py once to download the corpus)')
+        return
+    assert sum(len(l) - 1 for l in open(path)) == 16586907
+    from ngram_model import SparseNgram
+    m = SparseNgram(5, source='eltec')
+    assert m.score('seefrontennochmalsschiessen') > m.score('icefronsennochmaldsodietder')
+
+
 def test_viterbi_reaches_candidate():
     for order in ('3', '4'):
         r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py'),
