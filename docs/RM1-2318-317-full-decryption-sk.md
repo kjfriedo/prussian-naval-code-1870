@@ -32,7 +32,7 @@ Preklad: „Od mojej poslednej správy o vyzbrojovaní sa usilovne pracovalo ďa
 - Obsah depeše je tým známy celý. Pozorovaná konvencia znamienka (stanice P = C + K, Berlín P = C − K) platí aj tu.
 
 ## Poznámka k Viterbiho skriptu
-Opravený skript (1. 12. 2026) má rozšírenú, symetrickú tabuľku zámen (vrátane S/T, O/C, D/B) a presné hľadanie bez orezávania. Kandidát je v ňom dosiahnuteľný (test `tests/test_reproduction.py`). Automatické optimum sa však od kandidáta líši v 30 zo 186 pozícií (skóre −554 oproti −610 pri pokute 3): trigramový model sám nenájde slová ako *Seefronten*. Kandidát preto stojí na dobovom okrajovom dešifráte, nie na výstupe programu.
+Opravený skript (1. 12. 2026) má rozšírenú, symetrickú tabuľku zámen (vrátane S/T, O/C, D/B), presné hľadanie bez orezávania a tetragramový model (`scripts/ngram_model.py`, interpolovaný s nižšími rádmi). Kandidát je dosiahnuteľný (test `tests/test_reproduction.py`). Automatické optimum sa s kandidátom zhoduje v 160 zo 186 pozícií pri tetragramoch (158 pri trigramoch). Zvyšné rozdiely (napr. *derden iceflossen* namiesto *werden Seefronten*) ukazujú, že písmenový model sám text nenájde. Kandidát stojí na dobovom okrajovom dešifráte.
 
 ## Fragment fol. 8 RM 1/1887
 Nie je nevyriešený: je to koniec depeše L3 z fol. 7 (… *auf die Spur gekommen. Vorsicht.*), pozri `numeric-open-groups-sk.md`.

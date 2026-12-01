@@ -42,11 +42,24 @@ def test_letter_cipher_grouping():
     assert run('ROVER', -1, 'tokm krwi lrij zcnz zgkv').replace(' ', '') != 'capitainharveywillge'
 
 
+def test_ngram_model_normalised():
+    import numpy as np
+    from ngram_model import build, score
+    for order in (3, 4):
+        m = build(order)
+        assert m.shape == (26,) * order
+        assert np.allclose(np.exp(m).sum(axis=-1), 1.0)
+    m4 = build(4)
+    # German text must score better than the earlier automatic misreading
+    assert score('seefrontennochmalsschiessen', m4) > score('icefronsennochmaldsodietder', m4)
+
+
 def test_viterbi_reaches_candidate():
-    r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py')],
-                       capture_output=True, text=True)
-    assert r.returncode == 0, r.stdout + r.stderr
-    assert 'candidate reachable under the confusion model: OK' in r.stdout
+    for order in ('3', '4'):
+        r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'scripts', 'viterbi_heldt_2318_317.py'),
+                            '--order', order], capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout + r.stderr
+        assert 'candidate reachable under the confusion model: OK' in r.stdout
 
 
 if __name__ == '__main__':
