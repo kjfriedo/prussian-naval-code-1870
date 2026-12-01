@@ -1,0 +1,117 @@
+group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	v1_value	v1_tier	review_v2
+11		C	oddeľovač / čiarka / prechod z hláskovania	T3:12;T4:30	otvorené	Bez bezpečného individuálneho priradenia.				C	
+25	koniec / bodka	C	ukončenie / interpunkcia	T1:41;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
+26	interpunkcia (,)	C	oddeľovač / číselný režim / tvarová značka	T1:13;T3:14;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
+40		C	ukončenie vety / bodka	T4:26	otvorené	Bez bezpečného individuálneho priradenia.				C	
+41		C	oddeľovač viet alebo vedľajšej vety	T2:24	otvorené	Bez bezpečného individuálneho priradenia.				C	
+84		U		T2:34	otvorené	Bez bezpečného individuálneho priradenia.				U	
+87	-e (?)	C		T1:19;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+89		U		T2:27	otvorené	Bez bezpečného individuálneho priradenia.				U	
+95	-e (pl.)	C		T1:5;T2:8;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+104	-s- (Fuge)	C		T1:8;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+105	-s (Fuge)	A		T1:21;T2:18;T4:5;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	-s (Fugen-/genitív -s)	B	-s (Fugen-/genitív -s)	B	Claude v4 24.11.2026
+106	-schen	B		T4:14	segmentácia+zarovnanie	T4 har|vey|-schen; variant písania s apostrofom nemení segmentáciu.			-schen	B	
+130		C	-s	T4:8	segmentácia+zarovnanie	Pravdepodobné zakončenie Marine-Ministerium-s v T4. Presná gramatická operácia nedoložená.				C	
+154	interpunkcia (.)	C		T1:25;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+162	-vet (Bouvet s 810)	C		RM2318/601	dobový rozklad 810 162 = Bouvet	Nízka sekcia.					Claude v3 23.11.2026
+172	es (?)	C	tvarová operácia / krátke gramatické slovo	T1:16;T1:38;T2:3;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
+200		C	tvarová operácia / časť pasívnej konštrukcie	T4:35	otvorené	Bez bezpečného individuálneho priradenia.				C	
+249		C	súčasť vyjadrenia 24; presný význam neurčený	T3:17	otvorené	Bez bezpečného individuálneho priradenia.				C	
+291	das / die	C		T1:2;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+419	ak	A		T1:28;T2:11;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			ak	B	Claude v4 24.11.2026
+434	ar	B		T3:25	segmentácia+zarovnanie	T3 h|ar|vey; podporené abecedným rozsahom a T4 har|vey.			ar	B	
+455		C	Ich / Auch / úvodný alebo gramatický znak	T2:1;T3:1;T4:1	zarovnanie	Otvorený text T4 nezačína Ich. Samotná opakovaná pozícia neurčuje význam.	Ich / An … (úvodná skupina Jachmannových telegramov)	C		C	
+561	abschneiden	B		T2:33	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	abschneiden	B	abschneiden	B	
+707	andern	B		T2:16	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	andern	B	andern	B	
+774	ankaufen / angekauft	A		T2:23;T4:34	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ankaufen / angekauft	A	ankaufen / angekauft	A	
+810	Bou- (Bouvet s 162)	C	B/Bo	RM2318/601	dobový rozklad 810 162 = Bouvet	Rozdelenie medzi 810 a 162 neuvedené.					Claude v3 23.11.2026
+1065	Ausland(e)	B		T1:11;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+1857	betreffend	B		T4:11	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	betreffend	B	betreffend	B	
+1887	beurtheilen	B		T1:40;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+1985	bitte	A		T3:2;T4:27	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	bitte	A	bitte	A	
+2347		C	tvarová operácia za schick- alebo ďalšie slovo	T4:25	otvorené	Bez bezpečného individuálneho priradenia.				C	
+2426		C	Capt. / Capitain	T3:23	otvorené	T3:23 medzi von a h|ar|vey. Pozičná a abecedná hypotéza; konkrétne slovníkové heslo nedokázané.				U	Gemini + pramenná/metodická kontrola 20. 11. 2026
+2681	da	B		T3:8	segmentácia+zarovnanie	T3 R|oe|r|da|n|s|z; nejde o celú časť dansz.			da	B	
+2716	Dampfer	B		T4:33	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Dampfer	B	Dampfer	B	
+2717	Dampfer / Dampfschiff	B		T2:7	zarovnanie	Doložený význam parníka. Presné heslo a flektovaný tvar nie sú z parafrázy jednoznačné.	Dampfer (iný tvar, napr. pl.)	B	Dampfer / Dampfschiff	B	
+2732	dann	B		T1:14;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+2829	der	A	der / die / der- s tvarovou úpravou	T1:32;T2:28;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	der / die	C		C	Claude v4 24.11.2026
+2841	des	B		T4:6	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	des	B	des	B	
+2938	discret(e)	B		T1:18;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+3024	durch	A		T2:9;T3:3	zarovnanie	Dva doklady T2:9 a T3:3; opätovná kontrola atramentového dešifrátu T3 podporuje durch.	durch	A	durch	B	Gemini + pramenná/metodická kontrola 20. 11. 2026
+3240	e	A		T1:34;T2:6;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			e	B	Claude v4 24.11.2026
+3254	en	B		T2:30	segmentácia+zarovnanie	T2 französisch|en|Flotte; samostatná slabika/koncovka za 4229.			en	B	
+3345	ein	B		T4:32	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ein	B	ein	B	
+3359	eine	B		T1:17;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+3360	einen	B		T4:20	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	einen	B	einen	B	
+3496	empfehl-	B		T2:2	zarovnanie	Význam z otvoreného textu je jasný; heslo a operácia skupiny 172 zostávajú otvorené.	empfehle	B	empfehl-	B	
+3520	England	B		T2:21	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	England	B	England	B	
+3764	erwerben	B		T1:12;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+4165	Flotte	B		T2:31	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Flotte	B	Flotte	B	
+4184	Folge	B		T4:3	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Folge	B	Folge	B	
+4229	französisch	B		T2:29	zarovnanie	T2:29–30 französisch|en. Nepohltiť nasledujúcu skupinu 3254 do tohto hesla.	französischen	B	französisch	B	
+5079	h	B		T3:24	segmentácia+zarovnanie	T3 h|ar|vey = Harvey; vedľa 5080 možno O/o-podobná dvojica H/h, nie dôkaz.			h	B	
+5080	h	A		T1:31;T2:14;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			h	B	Claude v4 24.11.2026
+5096	har	B		T4:12	zarovnanie	T4:12–13 har|vey = Harvey; nie samostatné celé meno Harvey.	Harvey	B	har	B	
+5123		C	habe / pomocné sloveso; čítanie skupiny 5123 / 5723 / 5793	T4:18	zarovnanie	T4:18 je rukopisne nejednoznačné; nepoužiť ako pevný abecedný kotviaci bod.	habe / heute (?)	C		C	Alternatívu 5723 zachovať; definitívne čítanie nevyhlásené.
+5451	hierher	B		T3:29	zarovnanie	Priame zarovnanie záveru T3 s hierher senden zu lassen.	hierher	C	hierher	B	
+5787	ist	A	ist / I / iný prvok záveru otázky	T1:36;T4:36;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
+5810	ich	B		T4:19	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ich	B	ich	B	
+5831	im	B		T1:10;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+5842	in	A		T2:20;T4:2	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	in	A	in	A	
+5909	Instruction	B		T3:28	zarovnanie	T3 nebst Instruction hierher senden zu lassen.	Instruction	C	Instruction	B	
+6577	kann	B		T1:37;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+6639	Krieg(s)-	B		T1:7;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+7069	lassen	B		T3:32	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	lassen	B	lassen	B	
+7295	London	B		T4:23	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	London	B	London	B	
+7329	Mann	B		T1:35;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+7516	mit	A		T1:30;T2:13;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			mit	B	Claude v4 24.11.2026
+7602	Major	B		T3:4	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Major	B	Major	B	
+7681	Material	B		T1:9;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+7828	Marine(-Ministerium)	A		T1:3;T4:7;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	Marine-Ministerium	A	Marine-Ministerium	B	Claude v4 24.11.2026
+7938	Mittel-	B		T1:20;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+7953	Mittheilung	B		T4:29	zarovnanie	Iba jediný výskyt T4:29. Pôvodné A porušuje deklarovanú definíciu.	Mittheilung	A	Mittheilung	B	
+8210	n	B		T3:9	segmentácia+zarovnanie	T3 R|oe|r|da|n|s|z; číselne pred nach.			n	B	
+8300	nach	B		T4:22	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	nach	B	nach	B	
+8453	nebst	B		T3:27	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	nebst	B	nebst	B	
+8504	nicht	B		T1:39;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+8570	nothwendig	B		T1:23;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+8708	o	B		T1:27;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			o	B	Claude v4 24.11.2026
+8709	o	B		T2:10	segmentácia+zarovnanie	Začiatok Oaksmith v T2; vzťah k 8708 potrebuje originálny kľúč.			o	B	
+8717	oe	B		T3:6	segmentácia+zarovnanie	Segmentácia Roerdansz so začiatočnými písmenami R/O/R/D/N/S/Z.			oe	B	
+8732	or	B		T3:19	segmentácia+zarovnanie	T3 t|or|ped|os. Slabika pred lexikálnymi heslami O vysvetľuje zdanlivú inverziu.			or	B	
+8733	os	B		T3:21;T4:17	segmentácia+zarovnanie	Koniec Torpedos v T3 a T4.			os	B	
+8750	ob	A		T1:26;T4:31;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	ob	A	ob	A	Claude v4 24.11.2026
+8794	oder	A		T1:6;T2:15;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	oder	B	oder	B	Claude v4 24.11.2026
+8810	Offizier	B		T4:21	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Offizier	B	Offizier	B	
+9037	ped	B		T3:20;T4:16	segmentácia+zarovnanie	T3 t|or|ped|os a T4 tor|ped|os.			ped	B	
+9189	Person	A		T1:22;T2:19;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870	Person	B	Person	B	Claude v4 24.11.2026
+9295		C	p./p.p. alebo iný prvok pred 24	T3:13	otvorené	Bez bezpečného individuálneho priradenia.				C	
+9798	r	B		T3:5	segmentácia+zarovnanie	T3 R|oe|r|da|n|s|z = Roerdansz. Veľké R je hypotéza.			r	B	
+9800	r	B		T3:7	segmentácia+zarovnanie	T3 R|oe|r|da|n|s|z; presné varianty r/R neurčené.			r	B	
+10294	richtig	B		T1:33;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+10640	s	A		T1:29;T2:12;T3:10;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			s	A	Claude v4 24.11.2026
+10789		C	worden / otázka / iný záverečný prvok	T4:37	otvorené	Bez bezpečného individuálneho priradenia.				C	
+11023	schick-	B		T4:24	zarovnanie	T4 nach London geschickt; presný tvar hesla a funkcia 2347 neurčené.	schicken (geschickt)	B	schick-	B	
+11034	Schiff	B		T1:4;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+11181	schnell	B		T2:5	zarovnanie	T2 schnell|e; 3240 je kandidát na samostatné e.	schnelle	B	schnell	B	
+11392	sein	B		T1:24;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+11421	send-	B		T3:30	zarovnanie	T3 senden zu lassen; presné heslo a tvar zostávajú predmetom rekonštrukcie.	senden	B	send-	B	
+12258	t	B		T3:18	segmentácia+zarovnanie	T3 t|or|ped|os = Torpedos.			t	B	
+12339	tor	B		T4:15	segmentácia+zarovnanie	T4 tor|ped|os; porovnané s t|or|ped|os v T3.			tor	B	
+12438	Telegramm	B		T4:4	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Telegramm	B	Telegramm	B	
+13008	um	A		T2:25;T4:28	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	um	A	um	A	
+13158		U	un-/slabika v bloku 24	T3:16	zarovnanie	Hypotéza und vyvrátená: 13413 = und (RM 1/2318/601, 16.10.1870).	und (24 = vier und zwanzig?)	C	und	B	Claude v3 23.11.2026
+13413	und	B		RM2318/601	dobový ceruzkový rozklad	Otvorený telegram Jachmann 16.10.1870 s číselnými skupinami.					Claude v3 23.11.2026
+13693	vey	B		T3:26;T4:13	zarovnanie	T3 h|ar|vey a T4 har|vey. Torpedos leží v nasledujúcich skupinách.	Torpedo(s)	A	vey	B	
+14321	Vertrauen	B		T2:17	zarovnanie	T2 Vertrauen|s|Person; spojovacie s je samostatná skupina 105.	Vertrauen(s-)	B	Vertrauen	B	
+14450		C	vier	T3:15	zarovnanie	Súčasť bloku 14450 13158 249 zodpovedajúceho 24. Presná individuálna segmentácia nie je dokázaná.	vier	C	vier	B	Gemini + pramenná/metodická kontrola 20. 11. 2026
+14516	von	A		T3:22;T4:9	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	von	A	von	A	
+14581	vorgestern	B		T4:10	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	vorgestern	B	vorgestern	B	
+15103	wird	B		T1:15;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+15327	wolle(n)	B		T1:1;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
+15720	z	B		T3:11	segmentácia+zarovnanie	Záver mena Roerdansz. Pôvodný dohad Zünder zamietnutý v tomto zarovnaní.			z	B	
+15923	zu	A		T2:22;T2:32;T3:31	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	zu	A	zu	A	
+15954	Zufuhr	B		T2:26	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Zufuhr	B	Zufuhr	B	
+16105	zwei	B		T2:4	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	zwei	B	zwei	B	
+16428	Meteor	B		RM2318/601	dobový ceruzkový rozklad	Za zwei (16105): sekcia mien lodí za abecedou.					Claude v3 23.11.2026
