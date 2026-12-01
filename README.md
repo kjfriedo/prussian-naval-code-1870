@@ -58,7 +58,8 @@ Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Of
 - **Handwriting confusions** to allow for: I/J, I/S, C/E, A/U/Q/O, R/K/S/B, H/N. `scripts/viterbi_heldt_2318_317.py` resolves them with a German trigram model.
 
 ```
-python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher  (Heldt, 6 Aug 1870: "bis ich …")
+python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
+# Heldt, 6 Aug 1870: reading the 3rd letter K as B (K/B confusion) gives "bini cher" = "Bin ich er[mächtigt] …"
 ```
 
 Example decryption, Heldt, RM 1/2318/317 (1 Aug 1870):
