@@ -1,0 +1,20 @@
+Copyright (c) 2026 Jozef Krajčovič
+
+All contents of this repository (source code in `scripts/`, data in `data/`,
+documentation in `docs/` and README.md) are licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License
+(CC BY-NC 4.0):
+
+    https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may share and adapt this material for non-commercial purposes only,
+provided you give appropriate credit (Jozef Krajčovič, prussian-naval-code-1870,
+https://github.com/kjfriedo/prussian-naval-code-1870), provide a link to the
+license and indicate if changes were made. Commercial use of any part of this
+repository, including the code, requires the author's prior written permission.
+
+The 1870 source documents themselves are held by the Bundesarchiv (BArch RM 1/…)
+and the Politisches Archiv des Auswärtigen Amts; no archival images are
+included in this repository. Cite the originals as e.g. "BArch RM 1/1887".
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

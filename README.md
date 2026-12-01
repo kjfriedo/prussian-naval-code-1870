@@ -92,3 +92,4 @@ Author: Jozef Krajčovič (kjfriedo).
 
 Everything in this repository – code, data and documentation – is licensed under
 [CC BY-NC 4.0](LICENSE) (attribution required, no commercial use without permission).
+Copyright, attribution and permission details: [NOTICE](NOTICE).
