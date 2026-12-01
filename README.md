@@ -87,3 +87,8 @@ scripts/viterbi_heldt_2318_317.py   Viterbi decoder for doubtful letter readings
 Images are not included in this repository. They can be viewed in the Bundesarchiv portal *invenio* (BArch RM 1/…) and in PA AA *invenio*. Cite as **BArch RM 1/1887** and so on.
 
 Author: Jozef Krajčovič (kjfriedo).
+
+## License
+
+- Code (`scripts/`): [MIT](LICENSE)
+- Data and documentation (`data/`, `docs/`, this README): [CC BY 4.0](LICENSE-DATA.md)
