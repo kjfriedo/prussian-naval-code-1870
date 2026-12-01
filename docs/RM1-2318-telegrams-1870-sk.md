@@ -5,14 +5,14 @@
 ## 1. Prehľad šifrových telegramov
 | spis / snímka | čo to je | stav |
 |---|---|---|
-| 2318/37, 41, 39 | **jeden** písmenový telegram, Schillig → Ober-Commando der Marine, 30. 7. 1870, Nr 47–49/100, J.-Nr. **4332**, „27 Gruppen“, podpis Jachmann | **vylúštený** (§2) |
+| 2318/37, 41, 39 | **jeden** písmenový telegram, Schillig → Ober-Commando der Marine, podané 30. 7. (pole dátumu „W. 30/7“, čítanie 30/31 nie je úplne isté), expedované 31. 7. 1870 o 2:20, Nr 47–49/100, J.-Nr. **4332**, „27 Gruppen“, podpis Jachmann | **vylúštený** (§2) |
 | 2318/601 (fol. 298) | Jachmann, Schillig 16. 10. 1870, otvorený text so štyrmi **číselnými skupinami** `810 162 13413 16428`, ceruzkou dobový rozklad | čítanie (§3) |
 | 551/121 (fol. 60) | „Entzifferung“ Jachmannovho telegramu Bismarckovi, Wilhelmshaven 25. 7. 1870, FB 943 | iba dešifrát, šifrovaný text v spise nie je |
 | ostatné | 530: bez šifrových telegramov (len otvorené, tlačené pásky); 551: bez šifrových telegramov okrem 121 | — |
 
 Upozornenie k auditu Gemini/v2: snímky 2318/39 a 41 nie sú samostatné depeše (39 „Jachmann, 22 písmen“, 41 „z Emdenu“). Spolu so snímkou 37 tvoria jednu depešu: formuláre majú poradové čísla 47, 48 a 49 zo 100, všetky tri nesú rovnaké denníkové číslo 4332 a v hlavičke snímky 37 stojí „27 Gruppen“. 9 + 12 + 6 skupín = 27 skupín, 106 písmen (posledná skupina má 2 písmená). Fáza kľúča plynule pokračuje cez všetky tri listy (36 a 84 sú deliteľné 4).
 
-## 2. Depeša 4332 (Jachmann, 30. 7. 1870), heslo ROMA
+## 2. Depeša 4332 (Jachmann, 30./31. 7. 1870), heslo ROMA
 Prepis (vizuálny základ; pre snímku 41 je to vizuálny základ z v2):
 ```
 37: IGTM RFHH NUZU WSIE KQFA AYWN RGGL [H→I]EGE OMVR
@@ -41,7 +41,7 @@ Opravy (8 zo 106 znakov), každá je paleograficky prirodzená:
 | 39:13 | I | J | I = J; *st**a**rker* |
 | 39:22 | K | X | posledný znak; *Nebe**l*** |
 
-Obsahová kontrola: telegram je odpoveďou na otvorenú depešu 2318/55 z toho istého dňa („von Arminius keine Nachricht … dicker Nebel … bitte um Mittheilung ob Arminius nach Kiel zurückgekehrt“). Hmla aj Arminius sa zhodujú.
+Obsahová kontrola: telegram obsahovo nadväzuje na otvorenú depešu 2318/55 z 31. 7. (Arminius, hustá hmla). Obe však posiela Jachmann, takže tvrdenie, že 4332 je na ňu priamou odpoveďou, nie je preukázané; treba nájsť medziľahlú prichádzajúcu správu alebo porovnať presné časy podania.
 
 Snímku 39 som teda nedešifroval hrubou silou ako samostatný 22-písmenový text (to zlyhalo, pozri `RM1-1887-posudenie-auditov-Claude.md` §3). Je to koniec tejto depeše s fázou kľúča 84 mod 4 = 0.
 
@@ -53,7 +53,7 @@ Snímku 39 som teda nedešifroval hrubou silou ako samostatný 22-písmenový te
 | 4332 (RM 1/2318, 37/41/39) | Jachmann, Schillig → Berlin | P = C + ROMA |
 | L1 (RM 1/1887, fol. 1) | Berlin → Jachmann | P = C − ROVER |
 
-Hypotéza: Berlín šifroval C = P + K, stanice (Jachmann, Heldt) C = P − K. Ide buď o obrátené čítanie Vigenèrovej tabuľky na staniciach, alebo o zámernú dvojsmernú konvenciu. Heslo ROMA platilo najmenej 30. 7.–6. 8. 1870. ROVER je doložené 28. 9. 1870 (L1), teda išlo o neskoršiu výmenu hesla.
+Pozorovaná konvencia (bez dobového návodu): Berlín C = P + K, stanice (Jachmann, Heldt) C = P − K. ROMA a ROVER sú efektívne kľúče pri A = 0, nie nájdené pôvodné heslá. Ide buď o obrátené čítanie Vigenèrovej tabuľky na staniciach, alebo o zámernú dvojsmernú konvenciu. Heslo ROMA platilo najmenej 30. 7.–6. 8. 1870. ROVER je doložené 28. 9. 1870 (L1), teda išlo o neskoršiu výmenu hesla.
 
 ## 4. Číselný kód: nový doklad z 16. 10. 1870 (2318/601)
 Otvorený telegram Jachmanna (Schillig 143 SS 22) obsahuje uprostred číselné skupiny:
@@ -63,9 +63,9 @@ Pod páskou je ceruzkou zapísaný dobový rozklad so šípkami:
 - **13413 = „und“**
 - **16428 = „Meteor“** (pruské delové člny Meteor a francúzsky Bouvet: súboj pri Havane 9. 11. 1870; v októbri bola ich poloha predmetom otázky)
 
-Dôsledky pre kódovú knihu (RM1-1887-codebook-audit-v2.tsv):
-- **13413 = und** (stupeň B, dobový dešifrát). Hypotéza **13158 = und** (C) je tým **vyvrátená**. 13158 leží medzi *um* (13008) a *und* (13413), takže v bloku 14450 13158 249 („24“) je skôr „un-“, slabika alebo iný prvok.
-- **16428 = Meteor** leží za *zwei* (16105), teda **za koncom abecedy**. Ide o doklad osobitnej sekcie mien lodí na konci knihy. Rovnako tak možno chápať 15327, 15103, 15720 a podobné vysoké čísla.
+Dôsledky pre kódovú knihu (vedené ako samostatný októbrový súbor dokladov; žiadne zo štyroch čísel sa v augustových telegramoch nevyskytuje, totožnosť knihy je pravdepodobná, nie dokázaná):
+- **13413 = und** (stupeň B, dobový dešifrát). Hypotéza **13158 = und** (C) je tým **oslabená**, nie vyvrátená: vyvrátenie by vyžadovalo dokázať spoločnú knihu a to, že jedno slovo má jedinú hodnotu. 13158 leží medzi *um* (13008) a *und* (13413), takže v bloku 14450 13158 249 („24“) je skôr „un-“, slabika alebo iný prvok.
+- **16428 = Meteor** leží za *zwei* (16105), teda **za koncom abecedy**. Naznačuje to (nedokazuje) osobitnú sekciu mien lodí na konci knihy. [Zastarané: 15327 a 15103 sú podľa zarovnania T1 *wolle(n)* a *wird*, nie mená lodí.] Pôvodne tu stálo: rovnako tak možno chápať 15327, 15103, 15720 a podobné vysoké čísla.
 - **810 (+162) = Bou-vet:** 810 leží v pásme A/B. Potvrdzuje to, že mená sa skladajú zo slabikových alebo písmenových prvkov ako *Oaksmith* a *Roerdansz*. 162 patrí do nízkej gramatickej/slabikovej sekcie.
 - Ten istý kód teda používal Jachmann aj v októbri 1870, nielen v auguste.
 
@@ -90,7 +90,7 @@ Prešiel som on-line inventáre Bundesarchivu (EAD, open-data): RM 1, 2, 3, 4, 5
 - **RM 31 Marinestation der Ostsee:** z roku 1870 sú len RM 31/637–638 „Kriegsbereitschaft“ Bd. 1–2 a RM 31/633 „Freiwillige Seewehr“ (Kommandantur Kiel). Bez digitalizátu. Ako jediné by mohli obsahovať Heldtove koncepty L2 (Friedrichsort, 6. 8.), teda kontrolu smeru šifrovania na strane stanice.
 - **RM 92 (lodné denníky):** pre rok 1870 iba denníky (Logbuch), žiadne telegramy. Denník vlajkovej lode Jachmanna z leta 1870 v zozname nie je.
 - **RM 1/2863** „Nachlaß Adm. v. Stosch, Handakten Chef des Stabes K.Adm. Batsch 1870“, obsahuje aj „Korrespondenz mit Vizeadm. Jachmann“. Bez digitalizátu. Je to najlepší kandidát na súkromné alebo štábne kópie a koncepty.
-- **RM 1/2317** „Kriegsbereitschaft der Marine anno 1870“ Bd. 1 (júl 1870): bez digitalizátu. Je to predchodca RM 1/2318. Depeša 4332 (30. 7.) má poradové čísla 47–49 zo 100, takže ďalšie písmenové depeše z júla 1870 sú pravdepodobne v Bd. 1.
+- **RM 1/2317** „Kriegsbereitschaft der Marine anno 1870“ Bd. 1 (júl 1870): bez digitalizátu. Je to predchodca RM 1/2318. Depeša 4332 (podaná 30. 7., expedovaná 31. 7.) má poradové čísla 47–49 zo 100, takže ďalšie písmenové depeše z júla 1870 sú pravdepodobne v Bd. 1.
 - **RM 1/552** „Nachrichten über … französische Flotte“ Bd. 2 (10/1870–1874): má digitalizát, zatiaľ neprezretý (pokračovanie RM 1/551).
 - **N 226 Batsch:** obsahuje len listy z rokov 1871–1873.
 - **GStA PK, VI. HA, Nl Jachmann, E. v.:** 7 VE, 1846–1884, findbuch nie je on-line. Možný zdroj súkromných kópií.
@@ -166,7 +166,7 @@ ID digitalizátov: RM 1/528 `e738cd9e-681b-4384-966f-030f2cc71913`, 529 `29446c3
 - Zarovnanie je bez medzier a 1:1. Všetky nové lexikálne heslá ležia v očakávanom abecednom pásme (Ausland 1065 < betreffend 1857 < beurtheilen 1887; dann 2732 < der 2829 < discret 2938 < durch 3024; ein 3345 < eine 3359 < einen 3360; Krieg 6639 < Material 7681; Mittel 7938 < Mittheilung 7953; nebst 8453 < nicht 8504 < nothwendig 8570 < ob 8750; wird 15103 < wolle 15327 < zu 15923).
 - **Potvrdené nezávisle** (predtým B/C): 8750 = ob, 2829 = der, 3240 = e, 5787 = ist (aj T4:36 „angekauft … ist“), 105 = -s, 9189 = Person, 8794 = oder, Oaksmith = 8708/8709 419 10640 7516 5080.
 - **Nové:** 15327, 291, 11034, 6639, 7681, 5831, 1065, 3764, 2732, 15103, 3359, 2938, 7938, 8570, 11392, 10294, 7329, 6577, 8504, 1887. Nízke skupiny 25, 26, 87, 95, 104, 154 a 172 tvoria gramatickú a interpunkčnú sekciu.
-- Kódová kniha **v4**: `RM1-1887-codebook-v4.tsv`.
+- Kódová kniha: `data/codebook-v5.tsv` (v4 je nahradená).
 - **Ďalší krok:** RM 1/535 (559 snímok) obsahuje „Entzifferungen“ aj ďalších telegramov (napr. fol. 65 London 25. 7., fol. 104 London 28. 7.). Prejsť zvyšok spisu (sn. 305–559) a RM 1/529, 531, 532, 534 a hľadať ďalšie dešifráty s „FB“ číslami, ku ktorým by mohli existovať číselné originály.
 
 ### 10.1 Prehliadka zvyšku RM 1/535 (sn. 305–559) a začiatku RM 1/529 (24. 11. 2026)

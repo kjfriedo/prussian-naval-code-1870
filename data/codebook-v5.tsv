@@ -13,7 +13,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 106	-schen	B		T4:14	segmentácia+zarovnanie	T4 har|vey|-schen; variant písania s apostrofom nemení segmentáciu.			-schen	B	
 130		C	-s	T4:8	segmentácia+zarovnanie	Pravdepodobné zakončenie Marine-Ministerium-s v T4. Presná gramatická operácia nedoložená.				C	
 154	interpunkcia (.)	C		T1:25;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
-162	-vet (Bouvet s 810)	C		RM2318/601	dobový rozklad 810 162 = Bouvet	Nízka sekcia.					Claude v3 23.11.2026
+162	-vet (Bouvet s 810)	C		RM2318/601	dobový rozklad 810 162 = Bouvet	Nízka sekcia. Októbrový doklad (RM 1/2318/601); zhoda s augustovou knihou pravdepodobná, nedokázaná.					Claude v3 23.11.2026
 172	es (?)	C	tvarová operácia / krátke gramatické slovo	T1:16;T1:38;T2:3;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
 200		C	worden / pasívny alebo participiálny ukazovateľ	T4:35	zarovnanie	"T4 ""angekauft [200] ist"" = angekauft worden ist; nízka gramatická sekcia, „worden“ ako plné heslo by ležalo okolo 15000."		C		C	Claude v5 1.12.2026
 249		C	súčasť vyjadrenia 24; presný význam neurčený	T3:17	otvorené	Bez bezpečného individuálneho priradenia.				C	
@@ -24,7 +24,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 561	abschneiden	B		T2:33	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	abschneiden	B	abschneiden	B	
 707	andern	B		T2:16	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	andern	B	andern	B	
 774	ankaufen / angekauft	A		T2:23;T4:34	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ankaufen / angekauft	A	ankaufen / angekauft	A	
-810	Bou- (Bouvet s 162)	C	B/Bo	RM2318/601	dobový rozklad 810 162 = Bouvet	Rozdelenie medzi 810 a 162 neuvedené.					Claude v3 23.11.2026
+810	Bou- (Bouvet s 162)	C	B/Bo	RM2318/601	dobový rozklad 810 162 = Bouvet	Dvojica 810 162 = Bouvet (dobová glosa, okt. 1870, samostatný súbor dokladov). Rozdelenie Bou-/-vet je hypotéza C.					Claude v3 23.11.2026
 1065	Ausland(e)	B		T1:11;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
 1857	betreffend	B		T4:11	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	betreffend	B	betreffend	B	
 1887	beurtheilen	B		T1:40;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
@@ -53,7 +53,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 5079	h	B		T3:24	segmentácia+zarovnanie	T3 h|ar|vey = Harvey; vedľa 5080 možno O/o-podobná dvojica H/h, nie dôkaz.			h	B	
 5080	h	A		T1:31;T2:14;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			h	B	Claude v4 24.11.2026
 5096	har	B		T4:12	zarovnanie	T4:12–13 har|vey = Harvey; nie samostatné celé meno Harvey.	Harvey	B	har	B	
-5123	habe	B	5723/5793 (čítanie)	T4:18	zarovnanie+štruktúra	"T4 ""Torpedos habe ich einen Offizier"": slabiky h(5079) har(5096) ležia pred heslami H, preto habe=5123 je v poradí; 5723 by padlo pred ist/ich (I) a nesedí s „habe ich“."		C		C	Claude v5 1.12.2026
+5123	habe	B	5723/5793 (čítanie)	T4:18	zarovnanie+štruktúra	Význam habe (T4 „Torpedos habe ich einen Offizier“) B. Čítanie čísla zostáva neisté: 5123/5723/5793; abecedné pásmo H je podporný argument, nie paleografický dôkaz.		C		C	Claude v5 1.12.2026
 5451	hierher	B		T3:29	zarovnanie	Priame zarovnanie záveru T3 s hierher senden zu lassen.	hierher	C	hierher	B	
 5787	ist	A	ist / I / iný prvok záveru otázky	T1:36;T4:36;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
 5810	ich	B		T4:19	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ich	B	ich	B	
@@ -102,7 +102,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 12438	Telegramm	B		T4:4	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Telegramm	B	Telegramm	B	
 13008	um	A		T2:25;T4:28	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	um	A	um	A	
 13158		U	un-/slabika v bloku 24	T3:16	zarovnanie	Hypotéza und vyvrátená: 13413 = und (RM 1/2318/601, 16.10.1870).	und (24 = vier und zwanzig?)	C	und	B	Claude v3 23.11.2026
-13413	und	B		RM2318/601	dobový ceruzkový rozklad	Otvorený telegram Jachmann 16.10.1870 s číselnými skupinami.					Claude v3 23.11.2026
+13413	und	B		RM2318/601	dobový ceruzkový rozklad	Otvorený telegram Jachmann 16.10.1870 s číselnými skupinami. Októbrový doklad (RM 1/2318/601); zhoda s augustovou knihou pravdepodobná, nedokázaná.					Claude v3 23.11.2026
 13693	vey	B		T3:26;T4:13	zarovnanie	T3 h|ar|vey a T4 har|vey. Torpedos leží v nasledujúcich skupinách.	Torpedo(s)	A	vey	B	
 14321	Vertrauen	B		T2:17	zarovnanie	T2 Vertrauen|s|Person; spojovacie s je samostatná skupina 105.	Vertrauen(s-)	B	Vertrauen	B	
 14450		C	vier	T3:15	zarovnanie	Súčasť bloku 14450 13158 249 zodpovedajúceho 24. Presná individuálna segmentácia nie je dokázaná.	vier	C	vier	B	Gemini + pramenná/metodická kontrola 20. 11. 2026
@@ -114,4 +114,4 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 15923	zu	A		T2:22;T2:32;T3:31	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	zu	A	zu	A	
 15954	Zufuhr	B		T2:26	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	Zufuhr	B	Zufuhr	B	
 16105	zwei	B		T2:4	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	zwei	B	zwei	B	
-16428	Meteor	B		RM2318/601	dobový ceruzkový rozklad	Za zwei (16105): sekcia mien lodí za abecedou.					Claude v3 23.11.2026
+16428	Meteor	B		RM2318/601	dobový ceruzkový rozklad	Za zwei (16105): sekcia mien lodí za abecedou. Októbrový doklad (RM 1/2318/601); zhoda s augustovou knihou pravdepodobná, nedokázaná.					Claude v3 23.11.2026

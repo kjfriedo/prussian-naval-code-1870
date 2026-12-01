@@ -31,7 +31,7 @@ Poznámka: „Durch anliegende Quittung erledigt. ad acta B. 29. 7. 70“; peči
 1. Ministerstvo vojny poslalo cez Marine-Ministerium Ober-Commandu **dva exempláre „Militair-Chiffre“**: jeden pre Jachmanna (Nordsee, Wilhelmshaven), druhý pre Heldta (Ostsee, Kiel).
 2. **Jachmann mal okrem toho chiffre od Auswärtiges Amt des Norddeutschen Bundes.** Vojenský exemplár preto 28. 7. vrátil cez Lt. z. S. Stubenraucha. Heldt si vojenský exemplár ponechal a podpísal osobné potvrdenie.
 3. Pracovná hypotéza (zatiaľ nepotvrdená): Jachmannov **číselný kód s ~16 100 heslami** (T1 a ďalšie v RM 1/1887) je pravdepodobne **diplomatický kód Auswärtiges Amt**. Podporujú to rozsah a abecedná jednodielna stavba, ako aj fakt, že dešifrát T1 má číslo FB. Heldt by potom šifroval „Militair-Chiffre“ ministerstva vojny.
-4. **Rozpor, ktorý treba vysvetliť:** písmenové depeše oboch admirálov (Jachmann 4332 z 30. 7.; Heldt 2318/317 z 1. 8.) sa dešifrujú tým istým kľúčom ROMA (P = C + ROMA). Možné vysvetlenia:
+4. **Rozpor, ktorý treba vysvetliť:** písmenové depeše oboch admirálov (Jachmann 4332 z 30./31. 7.; Heldt 2318/317 z 1. 8.) sa dešifrujú tým istým kľúčom ROMA (P = C + ROMA). Možné vysvetlenia:
    - (i) ROMA patrí k inému, námornému systému Ober-Commanda, spoločnému pre obe stanice;
    - (ii) AA chiffre obsahovala aj písmenový systém s tým istým kľúčom;
    - (iii) kľúče boli rozoslané nezávisle od kníh.

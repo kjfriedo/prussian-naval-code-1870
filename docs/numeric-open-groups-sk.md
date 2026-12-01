@@ -5,7 +5,7 @@ Všetky štyri Jachmannove číselné telegramy (T1–T4) sú zarovnané s dobov
 ## Zmeny v kódovej knihe v5
 | skupina | v4 | v5 | dôvod |
 |---|---|---|---|
-| 5123 | C (habe/heute?) | **habe, B** | T4 „… Torpedos [5123] ich einen Offizier“ = *habe ich*. Slabiky h (5079) a har (5096) stoja pred heslami písmena H, takže *habe* = 5123 do poradia zapadá. Čítanie 5723 by padlo do pásma I pred *ist* (5787) a *ich* (5810), čo kontextu nezodpovedá. |
+| 5123 | C (habe/heute?) | **význam habe, B; číslo neisté (5123/5723/5793)** | T4 „… Torpedos [5123] ich einen Offizier“ = *habe ich*. Abecedné pásmo je podporný argument, nie paleografický dôkaz čítania. Slabiky h (5079) a har (5096) stoja pred heslami písmena H, takže *habe* = 5123 do poradia zapadá. Čítanie 5723 by padlo do pásma I pred *ist* (5787) a *ich* (5810), čo kontextu nezodpovedá. |
 | 200 | C | C: *worden* / pasívny ukazovateľ | T4 „ob ein Dampfer angekauft [200] ist“ = *angekauft worden ist*. Plné heslo *worden* by ležalo okolo 15000, preto ide o gramatický znak z nízkej sekcie. |
 | 455 | C (Ich?) | C: úvodná alebo procedurálna skupina | Stojí na začiatku T2, T3 aj T4 bez ohľadu na prvé slovo (*Ich empfehle*, *Ich bitte*, *In Folge*). T1 ju nemá. V pásme A leží za slabikou *ar* (434) a pred *abschneiden* (561), takže nejde o *Ich* (to je 5810). |
 
@@ -24,4 +24,4 @@ Všetky štyri Jachmannove číselné telegramy (T1–T4) sú zarovnané s dobov
 | 10789 | T4:37 | „angekauft worden ist [10789]“ = otáznik? | Pásmo S medzi *s* (10640) a *schick-* (11023). Ak je to „?“, bolo by zapísané slovom (napr. *Schluss/Frage*), čo nie je dokázané. |
 
 ## Písmenové depeše – stav
-Všetky nájdené písmenové depeše sú vylúštené: L1 (ROVER), L2, L3, 4332, 2318/41 a 2318/317 (ROMA). Fragment na RM 1/1887 fol. 8 („mszv ffei tvf“) je koniec L3: *… auf die Spur gekommen. Vorsicht.* Prvé písmeno *m* je čítané, emendácia na *d*. Toto vylúštenie bolo už v audite v2 (§4.3).
+Všetky nájdené písmenové depeše majú známy obsah: L1 (ROVER), L2, L3, 4332 (listy 2318/37 + 41 + 39 ako jedna depeša) a 2318/317 (ROMA; obsahová rekonštrukcia s emendáciami). Fragment na RM 1/1887 fol. 8 („mszv ffei tvf“) je koniec L3: *… auf die Spur gekommen. Vorsicht.* Prvé písmeno *m* je čítané, emendácia na *d*. Toto vylúštenie bolo už v audite v2 (§4.3).
