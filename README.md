@@ -62,8 +62,10 @@ python3 scripts/letter_cipher.py ROMA + "KUKI LTSR"   # -> biwi cher
 # Heldt, 6 Aug 1870: reading the 3rd letter K as B (K/B confusion) gives "bini cher" = "Bin ich er[mächtigt] …"
 ```
 
-Example decryption, Heldt, RM 1/2318/317 (1 Aug 1870):
-> Seit meinem letzten Bericht über Armirung ist fleissig weiter gearbeitet worden. Morgen werden […] Besatzung vollständig. Bau einer neuen Redoute oberhalb Jägersberg in Aussicht genommen. Heldt.
+Example – Heldt, RM 1/2318/317 (Friedrichsort, 1 Aug 1870), **fully decrypted** with ROMA, `P = C + K`:
+> Seit meinem letzten Bericht über Armirung ist fleissig weit[e]r gearbeitet worden. Morgen werden Seefronten nochmals schiessen. Besatzungen vollständig. Bau einer neuen Redoute oberhalb Jägersberg in Aussicht genommen. Heldt.
+
+Readings and emendations group by group are in `docs/RM1-2318-317-full-decryption-sk.md`.
 
 ## Repository layout
 
@@ -78,7 +80,9 @@ scripts/viterbi_heldt_2318_317.py   Viterbi decoder for doubtful letter readings
 
 ## Open questions
 
-- Decipherments of T3/T4 outside RM 1/1887 have not been found. Groups 21–27 and 30–31 of RM 1/2318/317 are still unread.
+- Decipherments of T3/T4 outside RM 1/1887 have not been found.
+- RM 1/2318/317, groups 30–31 are illegible on the scan; reconstructed as NZJO UXGT ("envo llst"), to be checked on the original.
+- RM 1/1887 fol. 8 fragment "mszr ffei trf" does not yield text with ROMA/ROVER in either direction.
 - The ciphertext of the 25 Jul 1870 telegram to Bismarck (PA AA RZ 201/6206, fol. 83–84) is not preserved.
 - The following files are not digitised and still need to be consulted: RM 1/2863, RM 31/637–638, RM 31/652 („Segelordres, Chiffre, Codex, Signalwesen“, 1875–1879) and the PA AA RAV files listed above.
 
