@@ -28,7 +28,7 @@ Primary source: **Bundesarchiv RM 1/1887** „Chiffrirte Original-Depeschen“ (
 | T4 | 8 Aug 1870 | 37 | Decipherment on RM 1/1887 fol. 9–10 |
 | RM 1/2318/601 | 16 Oct 1870 | – | Plain-text telegram with pencilled code groups (13413 und, 16428 Meteor, 810 162 Bouvet) |
 
-All groups are listed in `data/groups-RM1-1887.tsv`. The code book, with confidence grades, is in `data/codebook-v4.tsv`.
+All groups are listed in `data/groups-RM1-1887.tsv`. The code book, with confidence grades, is in `data/codebook-v5.tsv`.
 
 **Confidence grades:**
 - **A**: two independent occurrences, consistent with the alphabet.
@@ -70,7 +70,7 @@ Readings and emendations group by group are in `docs/RM1-2318-317-full-decryptio
 ## Repository layout
 
 ```
-data/codebook-v4.tsv          reconstructed code book (group, value, grade, evidence …)
+data/codebook-v5.tsv          reconstructed code book (group, value, grade, evidence …)
 data/groups-RM1-1887.tsv      transcription of all numeric groups (telegram, folio, image, position)
 docs/                         research notes (Slovak) on RM 1/2317 and RM 1/2318
 scripts/letter_cipher.py      ROMA/ROVER encryption/decryption
@@ -82,7 +82,8 @@ scripts/viterbi_heldt_2318_317.py   Viterbi decoder for doubtful letter readings
 
 - Decipherments of T3/T4 outside RM 1/1887 have not been found.
 - RM 1/2318/317, groups 30–31 are illegible on the scan; reconstructed as NZJO UXGT ("envo llst"), to be checked on the original.
-- RM 1/1887 fol. 8 fragment "mszr ffei trf" does not yield text with ROMA/ROVER in either direction.
+- RM 1/1887 fol. 8 ("mszv ffei tvf") is the end of the Berlin dispatch on fol. 7 (ROMA, `P = C − K`): "… auf die Spur gekommen. Vorsicht." (first letter read m, emended d). All letter dispatches found so far are therefore fully decrypted.
+- Numeric groups still without a secure meaning: 11, 41, 84, 89, 130, 172, 249, 455, 2347, 2426, 9295, 10789, 13158, 14450 (see `docs/numeric-open-groups-sk.md`).
 - The ciphertext of the 25 Jul 1870 telegram to Bismarck (PA AA RZ 201/6206, fol. 83–84) is not preserved.
 - The following files are not digitised and still need to be consulted: RM 1/2863, RM 31/637–638, RM 31/652 („Segelordres, Chiffre, Codex, Signalwesen“, 1875–1879) and the PA AA RAV files listed above.
 

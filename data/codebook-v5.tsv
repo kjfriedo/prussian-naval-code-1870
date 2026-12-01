@@ -15,12 +15,12 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 154	interpunkcia (.)	C		T1:25;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
 162	-vet (Bouvet s 810)	C		RM2318/601	dobový rozklad 810 162 = Bouvet	Nízka sekcia.					Claude v3 23.11.2026
 172	es (?)	C	tvarová operácia / krátke gramatické slovo	T1:16;T1:38;T2:3;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
-200		C	tvarová operácia / časť pasívnej konštrukcie	T4:35	otvorené	Bez bezpečného individuálneho priradenia.				C	
+200		C	worden / pasívny alebo participiálny ukazovateľ	T4:35	zarovnanie	"T4 ""angekauft [200] ist"" = angekauft worden ist; nízka gramatická sekcia, „worden“ ako plné heslo by ležalo okolo 15000."		C		C	Claude v5 1.12.2026
 249		C	súčasť vyjadrenia 24; presný význam neurčený	T3:17	otvorené	Bez bezpečného individuálneho priradenia.				C	
 291	das / die	C		T1:2;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
 419	ak	A		T1:28;T2:11;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			ak	B	Claude v4 24.11.2026
 434	ar	B		T3:25	segmentácia+zarovnanie	T3 h|ar|vey; podporené abecedným rozsahom a T4 har|vey.			ar	B	
-455		C	Ich / Auch / úvodný alebo gramatický znak	T2:1;T3:1;T4:1	zarovnanie	Otvorený text T4 nezačína Ich. Samotná opakovaná pozícia neurčuje význam.	Ich / An … (úvodná skupina Jachmannových telegramov)	C		C	
+455		C	úvodná/procedurálna skupina staníc	T2:1;T3:1;T4:1	zarovnanie	Stojí na začiatku T2, T3, T4 bez ohľadu na prvé slovo (Ich empfehle / Ich bitte / In Folge); T1 ju nemá. V pásme A za slabikou ar (434) a pred abschneiden (561): slabika as/at/au alebo procedurálny znak, nie „Ich“.		C		C	Claude v5 1.12.2026
 561	abschneiden	B		T2:33	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	abschneiden	B	abschneiden	B	
 707	andern	B		T2:16	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	andern	B	andern	B	
 774	ankaufen / angekauft	A		T2:23;T4:34	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ankaufen / angekauft	A	ankaufen / angekauft	A	
@@ -53,7 +53,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 5079	h	B		T3:24	segmentácia+zarovnanie	T3 h|ar|vey = Harvey; vedľa 5080 možno O/o-podobná dvojica H/h, nie dôkaz.			h	B	
 5080	h	A		T1:31;T2:14;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			h	B	Claude v4 24.11.2026
 5096	har	B		T4:12	zarovnanie	T4:12–13 har|vey = Harvey; nie samostatné celé meno Harvey.	Harvey	B	har	B	
-5123		C	habe / pomocné sloveso; čítanie skupiny 5123 / 5723 / 5793	T4:18	zarovnanie	T4:18 je rukopisne nejednoznačné; nepoužiť ako pevný abecedný kotviaci bod.	habe / heute (?)	C		C	Alternatívu 5723 zachovať; definitívne čítanie nevyhlásené.
+5123	habe	B	5723/5793 (čítanie)	T4:18	zarovnanie+štruktúra	"T4 ""Torpedos habe ich einen Offizier"": slabiky h(5079) har(5096) ležia pred heslami H, preto habe=5123 je v poradí; 5723 by padlo pred ist/ich (I) a nesedí s „habe ich“."		C		C	Claude v5 1.12.2026
 5451	hierher	B		T3:29	zarovnanie	Priame zarovnanie záveru T3 s hierher senden zu lassen.	hierher	C	hierher	B	
 5787	ist	A	ist / I / iný prvok záveru otázky	T1:36;T4:36;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				C	Claude v4 24.11.2026
 5810	ich	B		T4:19	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ich	B	ich	B	
