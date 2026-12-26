@@ -56,4 +56,7 @@ Dešifrát AA odpísaný pre Marine-Ministerium:
   - **o námorníctve, Jachmannovi ani šifre nič** a nie sú tam žiadne šifrové skupiny, iba dešifráty („Entzifferung“) a koncepty s poznámkou „Tel. chiffr.“;
   - čísla denníka AA dosahujú 31. 7. hodnotu A 3483, čo súhlasí s A 3657 pre 5. 8.
 - **RZ 201/6354–6356** = „Verkehr des Kaisers Napoleon und dessen Gefolge auf Wilhelmshöhe – Intercepta“, Bd. 1–3 (9/1870 – 1871, Beiacten 3b). S Jachmannom nesúvisia, môžu sa hodiť k téme NAF 11355.
-- **RZ 201/6347–6353** sú na Drive iba ako nezdieľané zipy. Podľa poradia ide o ďalšie zväzky tej istej série od augusta 1870 a tie treba prezrieť kvôli A 3657.
+- **RZ 201/6347** (Geheime Akten Bd. 2, 1. 8. – 10. 9. 1870, 89 fol.):
+  - register (sn. 3–12) som prečítal celý; obsah tvoria iba talianske záležitosti (Haug, Rasch, Gerazzi, Holstein, Angeli), Studemund a Bluntschli;
+  - **námorníctvo, Jachmann ani A 3657 sa v ňom nevyskytujú**; čísla A preskakujú z 3532 (3. 8.) na 3963 (13. 8.).
+- **Záver:** séria „Geheime Akten“ (RZ 201/6346 ff.) Jachmannove telegramy neobsahuje. Patria do **netajnej** série „Akten betreffend den Krieg mit Frankreich“ (I.A.B.c Frankreich 70). V nej je A 3118 (25. 7.) v RZ 201/6206 = Bd. 10. A 3657 (5. 8.) teda bude v niektorom z nasledujúcich zväzkov **RZ 201/6207 ff.**; ich zipy na Drive nie sú. RZ 201/6348–6353 (Geheime Akten Bd. 3 ff., od septembra 1870) už netreba.
