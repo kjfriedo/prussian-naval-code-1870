@@ -48,3 +48,12 @@ Dešifrát AA odpísaný pre Marine-Ministerium:
 1. **PA AA, spis „Krieg mit Frankreich 1870–71“ (RZ 201/62xx, I.A.B.c Frankreich 70) zväzok pre 5.–6. 8. 1870:** v registri hľadať A 3657. Pravdepodobne nájdeme iba dešifrát (overenie čítania a dodatky na okraji, napr. komu bol odpis poslaný). Rovnako hľadať č. 1–3 (22. 7. – 4. 8.).
 2. **PA AA:** hľadať exemplár alebo opis „Militär-Chiffre“ AA (1867–1870). Ak sa zachoval, rozhodne otvorené skupiny priamo.
 3. Šifrový telegram Berlín → Jachmann z 21. 7. 1870 (Cherbourg, Knuth) má známy otvorený text (§ 2.1). Ak sa nájde, je to ďalší pár pre písmenovú šifru a test kľúča z júla. Kandidáti: RM 1/2863 (Batsch), RM 31/637–638, Nl Jachmann (GStA PK).
+
+## 4. Doplnok (26. 12. 2026, večer): RZ 201 na Drive
+- **RZ 201/6346** (Geheime Akten „Krieg mit Frankreich“, Bd. 1, 17.–31. 7. 1870, Frankreich No. 70 geheim, 77 fol., 131 snímok) som prezrel celý:
+  - register fol. 1–77 (sn. 3–9) a všetky strany;
+  - obsah: Rusko (Alexander II.), Rakúsko, Taliansko (Garibaldi, de Angeli, Holstein), Rohlfs, Haug, Studemund;
+  - **o námorníctve, Jachmannovi ani šifre nič** a nie sú tam žiadne šifrové skupiny, iba dešifráty („Entzifferung“) a koncepty s poznámkou „Tel. chiffr.“;
+  - čísla denníka AA dosahujú 31. 7. hodnotu A 3483, čo súhlasí s A 3657 pre 5. 8.
+- **RZ 201/6354–6356** = „Verkehr des Kaisers Napoleon und dessen Gefolge auf Wilhelmshöhe – Intercepta“, Bd. 1–3 (9/1870 – 1871, Beiacten 3b). S Jachmannom nesúvisia, môžu sa hodiť k téme NAF 11355.
+- **RZ 201/6347–6353** sú na Drive iba ako nezdieľané zipy. Podľa poradia ide o ďalšie zväzky tej istej série od augusta 1870 a tie treba prezrieť kvôli A 3657.
