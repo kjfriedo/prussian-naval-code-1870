@@ -42,7 +42,11 @@ RM 1/2317 (fol. 318–320, 25–28 Jul 1870) shows the following:
 - The War Ministry sent two copies of a **„Militair-Chiffre“**, one for Jachmann and one for Heldt.
 - Jachmann returned his copy because he had already received a cipher from the **Auswärtiges Amt des Norddeutschen Bundes**.
 
-Working hypothesis (not yet proven): Jachmann's numeric code is the **Foreign Office code**. To test it, the following PA AA files should contain instructions on the North German Confederation ciphers from 1867 onwards:
+New evidence from RM 1/551 (see `docs/RM1-551-880-Militaer-Chiffre-AA-sk.md`):
+- On **21 Jul 1870** the Foreign Office (Thile) told the Marine-Ministerium that Jachmann did not yet have the **„Militär-Chiffre des Auswärtigen Amts“** and that a copy was being sent to him that day (RM 1/551/30).
+- On **5 Aug 1870** Jachmann sent an enciphered telegram from Schillig directly to the Foreign Office. The Foreign Office's decipherment („Entzifferung“ No. 4, AA journal A 3657) was copied to the Navy (RM 1/551/130). It names Roerdansz, Dieudonné and Bouet.
+
+Working hypothesis (strongly supported, not yet proven by a code exemplar): Jachmann's numeric code is the Foreign Office's **Militär-Chiffre**. To test it, the following PA AA files should contain instructions on the North German Confederation ciphers from 1867 onwards:
 - RAV 237/194 (St Petersburg, „Chiffre – Absendung und Verfahren“, 1859–1899)
 - RAV 250/97 (Stockholm, „Chiffres“, VII 1867 –)
 - RAV 85/9 (Genoa, „Chiffrierwesen“, 1867–1908)

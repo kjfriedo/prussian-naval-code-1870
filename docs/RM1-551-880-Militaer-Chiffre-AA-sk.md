@@ -1,0 +1,49 @@
+# RM 1/551 a RM 1/880: prehliadka a nové doklady o „Militär-Chiffre“ (26. 12. 2026)
+
+## 1. Prezreté spisy
+| spis | obsah | snímok | výsledok |
+|---|---|---|---|
+| RM 1/551 | Nachrichten über die Stärke, Bewegung usw. der französischen Flotte, Bd. 1 (XVII.1.5.9, pôvodne 13), 7–9/1870 | 540 | žiadne číselné ani písmenové šifrové skupiny; 2 kľúčové doklady o šifre (§ 2) |
+| RM 1/880 | Ermietung von Privatdampfern und Schleppkähnen 1870 (XVII.1.1.13b) | 503 | žiadne šifry; telegramy (sn. 15, 45, 46, 70–75) sú v otvorenom texte |
+
+**Metóda:** stiahnuté všetky snímky z Drive a vyradené prázdne strany. Zvyšok (551: 372 strán, 880: 412 strán) som prezrel v náhľadových listoch a podozrivé strany vo výreze s plným rozlíšením.
+
+**Typy dokumentov v RM 1/551:**
+- **Odpisy dešifrátov AA** („Abschrift … Telegramm … Der Botschafter an das Auswärtige Amt. *Entzifferung*“), číslované podľa vyslanectva:
+  - Bernstorff, Londýn, napr. č. 90, 155, 171, 212;
+  - Kopenhagen, Haag, Stockholm, Brüssel, Karlsruhe.
+  - **Šifrový text tu nie je**, iba dešifrát.
+- Pásky Hughesovho prístroja v otvorenom texte: Jachmann zo Schilligu, Abendroth z Cuxhavenu, Kuhn.
+- Koncepty ministerstva Jachmannovi a Heldtovi.
+- Novinové výstrižky.
+
+## 2. Nové doklady
+
+### 2.1 RM 1/551/30 (fol. 29), sn. 59–60: Thile (AA) → Marine-Ministerium, Berlín 21. 7. 1870, D.B. 915
+Prvá strana je odpis Bernstorffovej správy (por. Knuth z Cherbourgu: nové pancierové lode, 20 000 mužov námornej pechoty). Druhá strana:
+
+> Da Admiral Jachmann den Militär-Chiffre des Auswärtigen Amts nicht besitzt, so bitte ich ergebenst, ihm diese Nachricht mittelst des dortigen Chiffres zukommen zu lassen. Ein Exemplar des Militär-Chiffres wird ihm heute zugeschickt.
+> Der Kanzler des Norddeutschen Bundes. In Vertretung **Thile**.
+
+Na okraji prvej strany je poznámka ministerstva: „Ist chiffrirt telegraphirt. ad acta M. M. 21. 7. 70“.
+
+**Dôsledky:**
+1. AA poslalo Jachmannovi **21. 7. 1870** exemplár **„Militär-Chiffre des Auswärtigen Amts“**. To je chiffre, ktorú spomína RM 1/2317/319–321. Kvôli nej Jachmann 28. 7. vrátil exemplár ministerstva vojny, „da sich derselbe bereits im Besitz einer solchen befand“. Výraz *einer solchen* (= Militair-Chiffre) naznačuje, že ide o **ten istý druh, pravdepodobne tú istú kódovú knihu** v dvoch exemplároch z dvoch úradov.
+2. Do 21. 7. Jachmann túto chiffre nemal. Číselný kód teda mohol používať až asi od 22.–23. 7. To súhlasí s tým, že najstarší číselný telegram T1 je z 1. 8.
+3. Marine-Ministerium malo **vlastnú chiffre** („dortiger Chiffre“) a 21. 7. ňou Jachmannovi telegrafovalo („chiffrirt telegraphirt“). Je to doklad, že už 21. 7. existovali šifrované telegramy Berlín → Jachmann vo vlastnom systéme námorníctva. Pravdepodobne ide o písmenovú šifru (efektívny kľúč ROMA, podobne ako L3). Zodpovedajúci otvorený text je Bernstorffova správa o Cherbourgu. Šifrový text sa v RM 1/1887, RM 1/2317 ani RM 1/2318 nenašiel.
+
+### 2.2 RM 1/551/130 (fol. 129), sn. 259–260: Jachmann → AA, Schillig 5. 8. 1870, 5 h 45, „Entzifferung“ č. 4, AA-Journal A 3657
+Dešifrát AA odpísaný pre Marine-Ministerium:
+
+> Telegramme von Brown London erhalte ich zu spät. Meldung, daß ein großes Schiff vor 24… Dover passirt hat, erhalte ich heute. Einen Vorsprung, den ich nicht einholen kann, hat es dann. Meldung vom 31. Juli von Roerdansz: In der Nordsee Admiral Dieudonné; aber nicht mit wieviel Schiffen in der Nordsee. Unerläßlich sind mir gute Nachrichten über den Feind; genaue Nachrichten über Admiral Bouets Flotte müßten mir genau vorliegen. Jachmann.
+
+**Dôsledky:**
+1. Jachmann **šifroval telegramy priamo pre AA** a AA ich dešifrovalo vo svojom Chiffrir-Bureau. Číslo „No. 4“ je poradové číslo jeho šifrovaných telegramov pre AA. Do 5. 8. poslal AA teda najmenej štyri.
+2. Je to priamy doklad, že Jachmann a AA zdieľali tú istú chiffre. S § 2.1 to výrazne podporuje hypotézu: **číselný kód telegramov T1–T4 (RM 1/1887) = Militär-Chiffre AA**.
+3. Text nie je paralelou žiadneho telegramu T1–T4. Obsahuje však tie isté mená ako T3 (Roerdansz, „24“) a meno **Bouet**. To súhlasí s októbrovým dokladom 810 162 = Bouvet/Bouet (hypotéza C).
+4. **Šifrový originál** tohto telegramu (číselné skupiny) by mal ležať v registratúre AA pod číslom **A 3657** (1870). Ak sa nájde, je to ďalší pár šifra–dešifrát pre rekonštrukciu kódovej knihy, a to s dlhým textom (asi 60 slov).
+
+## 3. Ďalšie kroky
+1. **PA AA:** dohľadať originál prijatého telegramu A 3657 (Schillig, 5. 8. 1870) a Jachmannove telegramy č. 1–3 pre AA. Kandidáti: spisy „Krieg 1870/71“ politického oddelenia (R …), prípadne pásky Chiffrir-Bureau; vyhľadávanie v invenio podľa „Jachmann“ alebo „A 3657“.
+2. **PA AA:** hľadať exemplár alebo opis „Militär-Chiffre“ AA (1867–1870). Ak sa zachoval, rozhodne otvorené skupiny priamo.
+3. Šifrový telegram Berlín → Jachmann z 21. 7. 1870 (Cherbourg, Knuth) má známy otvorený text (§ 2.1). Ak sa nájde, je to ďalší pár pre písmenovú šifru a test kľúča z júla. Kandidáti: RM 1/2863 (Batsch), RM 31/637–638, Nl Jachmann (GStA PK).
