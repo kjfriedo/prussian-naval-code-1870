@@ -41,9 +41,10 @@ Dešifrát AA odpísaný pre Marine-Ministerium:
 1. Jachmann **šifroval telegramy priamo pre AA** a AA ich dešifrovalo vo svojom Chiffrir-Bureau. Číslo „No. 4“ je poradové číslo jeho šifrovaných telegramov pre AA. Do 5. 8. poslal AA teda najmenej štyri.
 2. Je to priamy doklad, že Jachmann a AA zdieľali tú istú chiffre. S § 2.1 to výrazne podporuje hypotézu: **číselný kód telegramov T1–T4 (RM 1/1887) = Militär-Chiffre AA**.
 3. Text nie je paralelou žiadneho telegramu T1–T4. Obsahuje však tie isté mená ako T3 (Roerdansz, „24“) a meno **Bouet**. To súhlasí s októbrovým dokladom 810 162 = Bouvet/Bouet (hypotéza C).
-4. **Šifrový originál** tohto telegramu (číselné skupiny) by mal ležať v registratúre AA pod číslom **A 3657** (1870). Ak sa nájde, je to ďalší pár šifra–dešifrát pre rekonštrukciu kódovej knihy, a to s dlhým textom (asi 60 slov).
+4. **Šifrový originál** tohto telegramu (číselné skupiny) by v registratúre AA mal číslo **A 3657** (1870). Podľa nálezu z 23. 11. 2026 (RZ 201/6206, A 3118 = Jachmann → Bismarck 25. 7.) však AA zakladalo do vecného spisu **iba dešifrát**; pásky s číslami zostávali v Chiffrir-Bureau a doteraz sa nenašli. Pri A 3657 to bude pravdepodobne rovnaké. Šancu dáva iba spis Chiffrir-Bureau, ak sa zachoval.
+5. Číslovanie: 25. 7. telegrafoval Jachmann Bismarckovi už šifrovane (A 3118). 5. 8. má telegram č. 4. Jachmannove šifrované telegramy pre AA č. 1–3 sú teda z 22. 7. – 5. 8. a A 3118 je pravdepodobne č. 1 alebo 2.
 
 ## 3. Ďalšie kroky
-1. **PA AA:** dohľadať originál prijatého telegramu A 3657 (Schillig, 5. 8. 1870) a Jachmannove telegramy č. 1–3 pre AA. Kandidáti: spisy „Krieg 1870/71“ politického oddelenia (R …), prípadne pásky Chiffrir-Bureau; vyhľadávanie v invenio podľa „Jachmann“ alebo „A 3657“.
+1. **PA AA, spis „Krieg mit Frankreich 1870–71“ (RZ 201/62xx, I.A.B.c Frankreich 70) zväzok pre 5.–6. 8. 1870:** v registri hľadať A 3657. Pravdepodobne nájdeme iba dešifrát (overenie čítania a dodatky na okraji, napr. komu bol odpis poslaný). Rovnako hľadať č. 1–3 (22. 7. – 4. 8.).
 2. **PA AA:** hľadať exemplár alebo opis „Militär-Chiffre“ AA (1867–1870). Ak sa zachoval, rozhodne otvorené skupiny priamo.
 3. Šifrový telegram Berlín → Jachmann z 21. 7. 1870 (Cherbourg, Knuth) má známy otvorený text (§ 2.1). Ak sa nájde, je to ďalší pár pre písmenovú šifru a test kľúča z júla. Kandidáti: RM 1/2863 (Batsch), RM 31/637–638, Nl Jachmann (GStA PK).
