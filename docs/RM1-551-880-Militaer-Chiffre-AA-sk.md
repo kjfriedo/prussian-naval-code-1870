@@ -152,3 +152,38 @@ korešpondovať „mittelst der … Chiffre No. 265“.
   A 3542 (Štokholm, fol. 52–53), A 3543 (Hamburg 2. 8.: „P. Volkers in Helgoland“ dostal
   inštrukcie o odovzdávaní správ, fol. 54–57).
 * 6215: A 3579/3580 (Gibraltár 22. a 23. 7., pohyby francúzskej flotily, fol. 34–37).
+
+## 9. RZ 201/6213 (1.–2. 8. 1870): spravodajská linka konzul Kall → Wegener (Kiel) → Jachmann (29. 12. 2026)
+
+Zväzok stiahnutý z PA AA a uložený na Drive (snímky 001–226 hotové, zvyšok sa dosťahuje).
+Register: snímky 002–012 (sn. 010 ešte chýba).
+
+### 9.1 fol. 118 (sn. 222–223), A 3518, pr. 2. 8. 1870
+
+* **Telegram, Kiel 2. 8. 1870**, Oberpräsident (Scheel-Plessen) → Thile, **„Entzifferung“**:
+  bývalý pruský konzul, Kommerzienrat **Wegener** (obchod s drevom) v Kieli, je spoľahlivý a je
+  ochotný preberať telegramy a posielať ich ďalej veliteľom.
+* **Koncepty odpovedí na okraji a na rube** (J. No 1846, odoslané 2. 8. večer, 9.45):
+  1. Heydebrand, Kodaň No 9: Wegener v Kieli je vhodný a ochotný prijímať telegramy konzula
+     **Kalla** a posielať ich Marine-Ministeriu.
+  2. Scheel-Plessen, Kiel: požiadať Wegenera, aby Kallove telegramy posielal Marine-Ministeriu a
+     súčasne admirálovi Jachmannovi do Wilhelmshavenu.
+  3. **„Admiral Jachmann, Wilhelmshafen“: „Telegramme von Kommerzienrath Wegener in Kiel, im
+     Eingange mit K. bezeichnet, rühren von unserem Consul Kall in Friedrichshafen her.“**
+  4. List Marine-Ministeriu (ab 3. 8.): severonemecký konzul Kall vo Frederikshavne sa ponúkol
+     telegrafovať správy zaujímavé pre námorníctvo Wegenerovi do Kielu. Ten ich, označené „K.“,
+     bude posielať Marine-Ministeriu a podľa jeho želania súčasne admirálovi Jachmannovi.
+
+Súvisiace položky: A 3465 (Kodaň 29. 7. – Kall, fol. 15–16), A 3473 (Kodaň 29. 7.: Kall bude
+hlásiť o francúzskych lodiach, fol. 33), A 3361 (tel. do Kielu 2. 8., fol. 80).
+
+Význam pre RM 1/1887: od 2.–3. 8. dostával Jachmann okrem správ AA aj telegramy z Kielu
+s úvodným „K.“. Ak niektorý z telegramov T1–T4 začína skupinou zodpovedajúcou „K“ alebo
+odkazuje na Kiel/Frederikshavn, je to hlásenie Kallovej linky. Na overenie otvorených skupín
+treba ešte nájsť samotné Kallove hlásenia (pravdepodobne RM 1, Marine-Ministerium).
+
+### 9.2 Ďalšie čísla šifier AA
+
+fol. 1 (sn. 013), Madrid No 14, 1. 8. 1870: „Chiffr. mit No. 640“. Spolu s číslami 455
+(Jachmann), 381 (Londýn) a 265 (Bern) to potvrdzuje, že AA viedlo očíslované šifry pre
+jednotlivé misie a adresátov.
