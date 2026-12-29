@@ -330,7 +330,7 @@ nevyskytujú.** Námorné a spravodajské položky (neotvorené):
 * **A 3168 (fol. 70–73), Hamburg 26. 7.:** návrh dosadiť na Helgoland severonemeckého
   konzulárneho úradníka a zabezpečiť rýchle doručovanie depeší na Helgoland a z neho; telegram
   Redlichovi 26. 7. (urýchliť, opatrnosť pri doručovaní depeší na Helgoland); list 25. 7.
-  landrátovi v. Richthofenovi do Tönningu, aby správy, ktoré mu príjdu z Helgolandu od
+  landrátovi v. Richthofenovi do Tönningu, aby správy, ktoré mu prídu z Helgolandu od
   P. Volkersa, hneď telegrafoval do Berlína (k A 3024, § 14.1). **To je doteraz najstaršia
   doložená zmienka o Volkersovej linke (25.–26. 7.).**
 * A 3154 (fol. 48–51), Londýn 23. 7.: správa leg. sekretára v. Schmidthalsa o ceste do Doveru
@@ -376,5 +376,5 @@ Schmidthalsova misia do Doveru/Cherbourgu s odkazom na A 3657 (6207 A 3154).
 1. Overiť, či niektorý z telegramov T1–T4 (RM 1/1887) začína skupinami pre „P. H. berichtet“
    alebo „K.“ (otvorené skupiny 11, 40, 41, 84, 89, 130, 172 …).
 2. Hľadať Jachmannove telegramy č. 1–3 v spisoch hlavného stanu (Bismarck, Mainz) a v RM 1
-   (Marine-Ministerium), pripadne v RZ 201/6206 (A 3118).
+   (Marine-Ministerium), prípadne v RZ 201/6206 (A 3118).
 3. Hľadať súpis šifier AA (Chiffre Nr. 265–1340) – RAV 237/194, 250/97, 85/9.
