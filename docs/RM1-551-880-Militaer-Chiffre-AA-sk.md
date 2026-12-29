@@ -284,3 +284,39 @@ spravodajské položky (neotvorené):
 * A 3275 (fol. 65): Washington 28. 7., Telegr. No 9: ponuka kúpy dvoch skrutkových parníkov
   americkej vlády (odpis Marine-Ministeriu; odmietnutie A 3442, § 10).
 * A 3284 (fol. 82–84): Londýn 22. 7.: firma Heinke ponúka potápačské prístroje (br. m. Marine-Ministeriu).
+
+## 14. RZ 201/6208 (27. 7. 1870): Volkers od 27. 7. a „Chiffre 1340“ pre Gibraltár (29. 12. 2026)
+
+Register (sn. 002–011, fol. 1–103, A 3024–3252c) je prečítaný celý. Zväzok sa ešte dosťahuje
+(zatiaľ 171 snímok). **Jachmann ani Wilhelmshaven sa v registri nevyskytujú.**
+
+### 14.1 Začiatok helgolandskej linky
+* **fol. 1 (sn. 012), A 3024, Berlín 27. 7. 1870, „vertraulich“, vlastnoručne pre landráta
+  grófa Reventlowa v Husume:** ak mu Peter Volkers jun. pošle správy o pohyboch v Severnom mori,
+  má ich ihneď telegraficky postúpiť AA.
+* fol. 30–31 (A 3214): správa generálneho konzula v Hamburgu z 26. 7. o spojení s P. Volkersom
+  jun. na Helgolande.
+
+Chronológia linky: Redlich angažuje Volkersa (26. 7.) → Reventlow, Husum (27. 7.) → Cuxhaven:
+„Volkers wird Beobachtungen fortsetzen“ (28. 7., § 13) → Redlichova správa a Hepkeho záznam
+(28. 7., § 12) → obežník Jachmannovi a ďalším s úvodom „P. H. berichtet“ (30. 7., § 11) →
+inštrukcie Volkersovi (2. 8., § 8.2).
+
+### 14.2 fol. 8–9 (sn. 022–023), A 3199: šifra pre Gibraltár
+* Telegram London 26. 7. 1870, Bernstorff → Bundeskanzler, „Entzifferung“, No. 104:
+  francúzski agenti chcú položiť kábel z Francúzska do Dánska; z Gibraltáru už nie sú hlásené
+  lode. Bernstorff žiada: „Könnten Euer Excellenz mir einen alten Ziffern für den Consul in
+  Gibraltar und mich schicken … da unchiffrirte Telegramme nicht befördert werden.“
+* Okrajový pokyn AA: dvaja exempláre **„Chiffre 1340“** pre Gibraltár sa majú dať tomu, kto
+  zajtra cestuje do Londýna. Odpis Moltkemu a Marine-Ministeriu.
+
+Ďalšie číslo šifry AA (k 265, 381, 455, 640). Formulácia „einen alten Ziffern“ ukazuje, že
+pre nové spojenia AA prideľovalo staršie, inak nepoužívané šifry. Na číselné rozpätie 265–1340
+treba myslieť pri hľadaní súpisu šifier AA.
+
+### 14.3 Ďalšie námorné položky (neotvorené)
+A 3196 (Štokholm 26. 7.: cvičenie skerrovej flotily, fol. 5), A 3208/3208a (Roerdansz má
+v Londýne kúpiť balóny, fol. 20–22; Hamburg 27. 7.: francúzska flotila očakávaná v Belte,
+fol. 23), A 3226 (Londýn 27. 7., Telegr. No 107: francúzska flotila, maršal Lebœuf, fol. 56),
+A 3239 (Hoyer 27. 7.: francúzske vojnové lode pri Lister Tief, fol. 82), A 3244 (konzul Quehl,
+Kodaň 25. 7., fol. 91).
