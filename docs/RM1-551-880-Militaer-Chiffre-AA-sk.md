@@ -307,7 +307,7 @@ inštrukcie Volkersovi (2. 8., § 8.2).
   francúzski agenti chcú položiť kábel z Francúzska do Dánska; z Gibraltáru už nie sú hlásené
   lode. Bernstorff žiada: „Könnten Euer Excellenz mir einen alten Ziffern für den Consul in
   Gibraltar und mich schicken … da unchiffrirte Telegramme nicht befördert werden.“
-* Okrajový pokyn AA: dvaja exempláre **„Chiffre 1340“** pre Gibraltár sa majú dať tomu, kto
+* Okrajový pokyn AA: dva exempláre **„Chiffre 1340“** pre Gibraltár sa majú dať tomu, kto
   zajtra cestuje do Londýna. Odpis Moltkemu a Marine-Ministeriu.
 
 Ďalšie číslo šifry AA (k 265, 381, 455, 640). Formulácia „einen alten Ziffern“ ukazuje, že
