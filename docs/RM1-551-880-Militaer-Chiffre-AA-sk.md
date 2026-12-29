@@ -119,3 +119,36 @@ Zväzok má 209 snímok. Register (sn. 2–9) uvádza na fol. 22 „Telegr. des 
 > 2) Jachmann, Wilhelmshaven. **Chf. 455** … Das Auswärtige Amt giebt jede bei ihm einlaufende Nachricht über feindliche Schiffe sofort dem Marineministerium. Sollen wir Ihnen direct telegraphiren? (Nr. 1912, zur Station d. 6/8 11.40 [?])
 
 **Záver:** „Chf. 455“ je doložené druhýkrát (fol. 72 RZ 201/6217 a fol. 22 RZ 201/6218). AA a Jachmann si 5.–6. 8. 1870 vymieňali telegramy v šifre č. 455. Skupina 455 na začiatku T2–T4 je teda označenie tejto šifry.
+
+## 8. RZ 201/6214 (3. 8. 1870) a RZ 201/6215 (4. 8. 1870) (29. 12. 2026)
+
+Oba zväzky stiahnuté z PA AA invenio a uložené na Drive (priečinok „PA AA RZ 201 6207-6215“;
+6214 = 198 snímok, 6215 = 127 snímok). Registre (snímky 002–011, resp. 002–009) prečítané celé.
+Jachmannove telegramy ani dešifráty z Wilhelmshavenu/Schilligu v nich **nie sú**.
+
+### 8.1 RZ 201/6214 fol. 71–72 (A 3552): Marine-Ministerium nemá vlastnú šifru
+
+* **fol. 71** (sn. 144), Marine-Ministerium → Bismarck, Berlín 3. 8. 1870, pr. 3. 8. (A 3552):
+  prosí, aby AA cez majora Roerdansza pri vyslanectve v Londýne zakúpilo 24 torpéd od
+  kpt. Harveyho s inštrukciou na účet Marine-Ministeria a dalo ich poslať
+  „an den Vice-Admiral Jachmann nach Wilhelmshaven“.
+  Zdôvodnenie: „Das Marine-Ministerium wählt diesen Weg mit Major Roerdansz zu verkehren,
+  **da hier keine Chiffre vorhanden**“. Na okraji koncept: „Bernstorff London No 97 …
+  **Chiff. m. 381**“, J. No 1856.
+* **fol. 72** (sn. 145), čistopis konceptu: Berlín 3. 8., Thile → Bernstorff, London No 97,
+  „Tel. in Ziff.“, odoslané 3. 8. 2.20 popol.; neskoršia poznámka „cf. A 3638 v. 5/8“
+  (= odpoveď z Londýna, RZ 201/6217 fol. 72, pozri § 6).
+
+Význam: 3. 8. 1870 Marine-Ministerium samo nemalo šifru na telegrafický styk so zahraničím,
+preto všetko išlo cez AA. Okrajové čísla „Chiff. 381“ (London) a „Chf. 455“ (Jachmann) sú
+teda čísla šifier AA prideľovaných jednotlivým adresátom. Ďalší doklad tohto systému je
+fol. 70 (sn. 143, A 3551a, Bern 3. 8.): ceruzková poznámka, že Bern môže s hlavným stanom
+korešpondovať „mittelst der … Chiffre No. 265“.
+
+### 8.2 Ďalšie námorné položky (neotvorené)
+
+* 6214: A 3531 (Telegr. No 11 z Kodane 2. 8.: 8 francúzskych vojnových lodí plávalo z
+  Frederikshavnu na juh; odpis Marine-Ministeriu a gen. štábu, fol. 9), A 3533 (Lisabon),
+  A 3542 (Štokholm, fol. 52–53), A 3543 (Hamburg 2. 8.: „P. Volkers in Helgoland“ dostal
+  inštrukcie o odovzdávaní správ, fol. 54–57).
+* 6215: A 3579/3580 (Gibraltár 22. a 23. 7., pohyby francúzskej flotily, fol. 34–37).
