@@ -46,7 +46,9 @@ New evidence from RM 1/551 (see `docs/RM1-551-880-Militaer-Chiffre-AA-sk.md`):
 - On **21 Jul 1870** the Foreign Office (Thile) told the Marine-Ministerium that Jachmann did not yet have the **„Militär-Chiffre des Auswärtigen Amts“** and that a copy was being sent to him that day (RM 1/551/30).
 - On **5 Aug 1870** Jachmann sent an enciphered telegram from Schillig directly to the Foreign Office. The Foreign Office's decipherment („Entzifferung“ No. 4, AA journal A 3657) was copied to the Navy (RM 1/551/130). It names Roerdansz, Dieudonné and Bouet.
 
-Working hypothesis (strongly supported, not yet proven by a code exemplar): Jachmann's numeric code is the Foreign Office's **Militär-Chiffre**. To test it, the following PA AA files should contain instructions on the North German Confederation ciphers from 1867 onwards:
+Working hypothesis (strongly supported, not yet proven by a code exemplar): Jachmann's numeric code is the Foreign Office's **Militär-Chiffre**.
+
+**Group 455 is the cipher designator.** PA AA RZ 201/6217 fol. 72 (A 3638, 5 Aug 1870) is the Foreign Office decipherment of a London telegram for Jachmann; it concerns a torpedo steamer, Captain Harvey and dynamite charges. The Foreign Office's draft forwarding it to Jachmann is marked „Tel. chiffr. Chf. 455“, dispatched 5 Aug, 6.30 p.m. T2, T3 and T4 all open with group 455, while T1 does not. So 455 names the code („Chiffre No. 455“) and is not a word of the text. This links Jachmann's numeric code directly to the Foreign Office cipher numbered 455. To test it, the following PA AA files should contain instructions on the North German Confederation ciphers from 1867 onwards:
 - RAV 237/194 (St Petersburg, „Chiffre – Absendung und Verfahren“, 1859–1899)
 - RAV 250/97 (Stockholm, „Chiffres“, VII 1867 –)
 - RAV 85/9 (Genoa, „Chiffrierwesen“, 1867–1908)
@@ -112,7 +114,7 @@ tests/test_reproduction.py          reproduction tests (python3 tests/test_repro
 - Decipherments of T3/T4 outside RM 1/1887 have not been found.
 - RM 1/2318/317, groups 30–31 are illegible on the scan; reconstructed as NZJO UXGT ("envo llst"), to be checked on the original.
 - RM 1/1887 fol. 8 ("mszv ffei tvf") is the end of the Berlin dispatch on fol. 7 (ROMA, `P = C − K`): "… auf die Spur gekommen. Vorsicht." (first letter read m, emended d). All letter dispatches found so far are therefore fully decrypted.
-- Numeric groups still without a secure meaning: 11, 41, 84, 89, 130, 172, 249, 455, 2347, 2426, 9295, 10789, 13158, 14450 (see `docs/numeric-open-groups-sk.md`).
+- Numeric groups still without a secure meaning: 11, 41, 84, 89, 130, 172, 249, 2347, 2426, 9295, 10789, 13158, 14450 (see `docs/numeric-open-groups-sk.md`).
 - The ciphertext of the 25 Jul 1870 telegram to Bismarck (PA AA RZ 201/6206, fol. 83–84, decipherment only) has not been found in the files checked so far.
 - The following files are not digitised and still need to be consulted: RM 1/2863, RM 31/637–638, RM 31/652 („Segelordres, Chiffre, Codex, Signalwesen“, 1875–1879) and the PA AA RAV files listed above.
 

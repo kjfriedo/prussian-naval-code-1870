@@ -83,3 +83,23 @@ Signatúry denných zväzkov (I.A.B.c Frankreich 70) podľa invenio PA AA, všet
 Digitalizát RZ 201/6217: id `2c5fb66e-360f-4582-8a48-605dac8721fd`, 138 snímok. Obrázky sú na `…/invenio/invenio-viewer/lixe/files/2c/5f/<id>/RZ_201_6217_NNN.jpg` (963 × 1558 px).
 - Register, sn. 3: čísla A 3604–3608 (Hamburg, Mainz, Kopenhagen, Petrohrad). A 3657 bude v ďalšej časti registra.
 - Server PA AA 29. 12. opakovane vracal 504 Gateway Timeout, preto prehliadka nebola dokončená.
+
+## 6. RZ 201/6217 (5. 8. 1870): „Chf. 455“ (29. 12. 2026)
+Zväzok som prezrel z kópie na Drive (138 snímok). Register (sn. 2–9) obsahuje fol. 1–86 a čísla A 3469–3651. **A 3657 v ňom nie je**, bude v RZ 201/6218 (6. 8.).
+
+**Fol. 72 (sn. 119), A 3638:** telegram London 5. 8. 1870, 11.48 dopoludnia, prijatý 4.20, „Der Botschafter an das Auswärtige Amt“, *Entzifferung*, Duplicat. Text:
+
+> Für Admiral Jachmann von unserem Militair-Bevollmächtigten: Bitte sogleich einen erfahrenen Marine-Offizier, welcher geeignet ist einen Torpedo-Dampfer zu führen, [in Civil hierher zu schicken], um von Captain Harvey mündlich instruirt zu werden. Bitte Torpedo-Ladungen von je 80 Pf. Dynamit vorzubereiten. (gez.) Bernstorff.
+
+Koncept AA na okraji:
+
+> 1) Vice-Admiral Jachmann, Wilhelmshaven. **Tel. chiffr. Chf. 455.** Nachstehendes geht so eben für Euer Excellenz aus London von ~~Major Roerdansz~~ unserem Militair-Bevollmächtigten ein: [inser. wie nebenstehend]. — Ab Berlin d. 5/8 6.30 N.M.
+> 2) Copie des nebenstehenden Telegramms für das Marine-Ministerium mit der Bemerkung, daß der Inhalt sogleich telegraphisch in Ziffern an den Vice-Admiral Jachmann weitergegeben ist.
+
+Poradové číslo B. Nr. 1902.
+
+**Dôsledky:**
+1. **Skupina 455 = označenie šifry „Chiffre 455“.** T2, T3 aj T4 začínajú skupinou 455, T1 nie. AA napísalo na koncept pre Jachmanna „Tel. chiffr. Chf. 455“. Na začiatku telegramu teda odosielateľ uvádzal číslo šifry. 455 nie je slovo ani slabika textu. Vysvetľuje to aj inverziu v abecednom poradí (455 medzi *ar* 434 a 561).
+2. Jachmannov číselný kód je **šifra AA č. 455**, teda „Militär-Chiffre“ z 21. 7. Hypotéza o kóde AA je tým priamo podložená.
+3. Obsah nadväzuje na T3 (2. 8., Jachmann: Roerdansz, torpéda od Capt. Harvey) a na T4 (8. 8.). Odpoveď z Londýna prišla 5. 8. a AA ju ešte v ten deň poslalo Jachmannovi v šifre 455. Šifrový text tohto telegramu by bol u príjemcu (Wilhelmshaven) a nezachoval sa.
+4. **Ďalší krok:** v PA AA hľadať spis o šifrách AA s číslom 455 (Chiffre Nr. 455, okolo 1867–1870). Ide o súpis šifier alebo zoznam ich rozdelenia, napr. v RAV 237/194, 250/97 alebo 85/9.

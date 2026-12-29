@@ -20,7 +20,7 @@ group	value	tier	alternatives	evidence	method	note	previous_value	previous_tier	
 291	das / die	C		T1:2;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870				U	Claude v4 24.11.2026
 419	ak	A		T1:28;T2:11;T1 (RM535/302)	zarovnanie s dobovým dešifrátom	T1 dešifrát RM 1/535 fol. 146 (sn. 302), Maj. v. Boehn, 4.8.1870			ak	B	Claude v4 24.11.2026
 434	ar	B		T3:25	segmentácia+zarovnanie	T3 h|ar|vey; podporené abecedným rozsahom a T4 har|vey.			ar	B	
-455		C	úvodná/procedurálna skupina staníc	T2:1;T3:1;T4:1	zarovnanie	Stojí na začiatku T2, T3, T4 bez ohľadu na prvé slovo (Ich empfehle / Ich bitte / In Folge); T1 ju nemá. V pásme A za slabikou ar (434) a pred abschneiden (561): slabika as/at/au alebo procedurálny znak, nie „Ich“.		C		C	Claude v5 1.12.2026
+455	[indikátor kódu: Chiffre 455]	B	označenie šifry, nie slovo textu	T2:1;T3:1;T4:1	zarovnanie	Stojí na začiatku T2, T3, T4; T1 ju nemá. PA AA RZ 201/6217 fol. 72 (A 3638, 5. 8. 1870): koncept AA pre Jachmanna má poznámku „Tel. chiffr. Chf. 455“. 455 je teda číslo šifry (Militär-Chiffre AA), ktoré odosielateľ uvádzal na začiatku telegramu.		C		C	Claude 29.12.2026 (PA AA RZ 201/6217 fol. 72)
 561	abschneiden	B		T2:33	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	abschneiden	B	abschneiden	B	
 707	andern	B		T2:16	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	andern	B	andern	B	
 774	ankaufen / angekauft	A		T2:23;T4:34	zarovnanie	Pracovné priradenie podľa zachovaného otvoreného textu; abeceda je iba pomocné kritérium.	ankaufen / angekauft	A	ankaufen / angekauft	A	
