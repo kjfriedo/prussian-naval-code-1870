@@ -320,3 +320,61 @@ v Londýne kúpiť balóny, fol. 20–22; Hamburg 27. 7.: francúzska flotila o�
 fol. 23), A 3226 (Londýn 27. 7., Telegr. No 107: francúzska flotila, maršal Lebœuf, fol. 56),
 A 3239 (Hoyer 27. 7.: francúzske vojnové lode pri Lister Tief, fol. 82), A 3244 (konzul Quehl,
 Kodaň 25. 7., fol. 91).
+
+## 15. RZ 201/6207 (26. 7. 1870) (29. 12. 2026)
+
+Register (sn. 002–013, fol. 1–130, A 2808–3193) je prečítaný celý; zväzok sa ešte dopĺňa
+(zatiaľ asi 222 snímok, na Drive 125). **Jachmann, Wilhelmshaven ani Schillig sa v registri
+nevyskytujú.** Námorné a spravodajské položky (neotvorené):
+
+* **A 3168 (fol. 70–73), Hamburg 26. 7.:** návrh dosadiť na Helgoland severonemeckého
+  konzulárneho úradníka a zabezpečiť rýchle doručovanie depeší na Helgoland a z neho; telegram
+  Redlichovi 26. 7. (urýchliť, opatrnosť pri doručovaní depeší na Helgoland); list 25. 7.
+  landrátovi v. Richthofenovi do Tönningu, aby správy, ktoré mu príjdu z Helgolandu od
+  P. Volkersa, hneď telegrafoval do Berlína (k A 3024, § 14.1). **To je doteraz najstaršia
+  doložená zmienka o Volkersovej linke (25.–26. 7.).**
+* A 3154 (fol. 48–51), Londýn 23. 7.: správa leg. sekretára v. Schmidthalsa o ceste do Doveru
+  a Cherbourgu (odpis Marine-Ministeriu a Moltkemu). Okrajový odkaz „cf. A 3657 v. 6/8“ –
+  súvisí s Jachmannovou sťažnosťou na neskoré správy (§ 7).
+* A 3162 (fol. 61), Marine-Ministerium 26. 7.: odmieta kúpu tureckej vežovej lode; Telegr.
+  No 73 do Londýna.
+* A 3192 (fol. 127–128), Haag 26. 7.: včera juhovýchodne od Texelu videných 6 vojnových lodí
+  (odpis Moltkemu).
+* A 3022 (fol. 8–9), Telegr. No 4 do Štokholmu 26. 7.: niekoho poslať do Karlskrony sledovať
+  prípravy vo vojnovom prístave.
+
+## 16. Súhrn série RZ 201/6207–6218 (26. 7. – 6. 8. 1870) (29. 12. 2026)
+
+**Rozsah:** registre všetkých 11 denných zväzkov (6207–6215, 6217, 6218) sú prečítané. Zväzky
+6207–6215 sú uložené na Drive v priečinku „PA AA RZ 201 6207-6215“ (6217 a 6218 v
+samostatných priečinkoch používateľa). RZ 201/6216 v sérii nie je (ide 6215 → 6217).
+
+**1. Jachmannove vlastné telegramy pre AA č. 1–3 sa v sérii nenašli.** V registroch 6207–6215
+nie je ani jeden záznam „Telegr. des Adm. Jachmann“. Jediný doložený je č. 4 (A 3657, 5. 8.,
+6218 fol. 22). Č. 1–3 boli teda buď adresované inam (Bismarckovi do hlavného stanu – pozri
+A 3118 v 6206 –, alebo Marine-Ministeriu), alebo sú v sérii hlavného stanu / Chiffrir-Bureau.
+
+**2. Šifra AA č. 455 pre Jachmanna** je doložená dvakrát (6217 fol. 72, 6218 fol. 22). Z
+okrajových poznámok sú známe ďalšie čísla šifier AA: 265 (Bern), 381 (Londýn), 640 (Madrid),
+1340 (konzul v Gibraltári, „einen alten Ziffern“). Skupina 455 na začiatku T2–T4 je teda
+indikátor šifry, nie slovo.
+
+**3. Marine-Ministerium nemalo 3. 8. šifru pre styk so zahraničím** (A 3552, 6214 fol. 71:
+„da hier keine Chiffre vorhanden“) a všetko posielalo cez AA.
+
+**4. Dve spravodajské linky s vlastným úvodným označením telegramov**, ktoré Jachmann dostával:
+
+| linka | zdroj | trasa | úvod | doklady |
+|---|---|---|---|---|
+| Helgoland | Peter Volkers jun. (cez gen. konzula Redlicha) | Husum/Tönning, Bremerhaven/Cuxhaven → AA, Falkenstein, Jachmann, Heldt | „P. H. berichtet“ | 6207 A 3168 (25.–26. 7.), 6208 A 3024/3214, 6209 A 3297, 6210 A 3345 fol. 97–99, 6211 A 3345 fol. 11 (obežník 30. 7.), 6214 A 3543 |
+| Frederikshavn | konzul Kall | Kommerzienrat Wegener, Kiel → Marine-Ministerium + Jachmann | „K.“ | 6210 A 3361, 6213 A 3516, A 3518 (2. 8.) |
+
+**5. Ďalšie stopy k telegramom T1–T4:** Harveyho torpéda a Roerdansz (6214 A 3552, 6217 A 3638),
+Schmidthalsova misia do Doveru/Cherbourgu s odkazom na A 3657 (6207 A 3154).
+
+**Ďalšie kroky:**
+1. Overiť, či niektorý z telegramov T1–T4 (RM 1/1887) začína skupinami pre „P. H. berichtet“
+   alebo „K.“ (otvorené skupiny 11, 40, 41, 84, 89, 130, 172 …).
+2. Hľadať Jachmannove telegramy č. 1–3 v spisoch hlavného stanu (Bismarck, Mainz) a v RM 1
+   (Marine-Ministerium), pripadne v RZ 201/6206 (A 3118).
+3. Hľadať súpis šifier AA (Chiffre Nr. 265–1340) – RAV 237/194, 250/97, 85/9.
