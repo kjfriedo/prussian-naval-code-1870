@@ -201,8 +201,8 @@ Námorné položky:
 
 ## 11. RZ 201/6211 (30. 7. 1870): druhá spravodajská linka „P. H. berichtet“ (Helgoland) (29. 12. 2026)
 
-Register (sn. 002–008, fol. 1–81, A 3313–3422a) je prečítaný celý. Zväzok sa ešte dosťahuje
-(zatiaľ 133 snímok).
+Register (sn. 002–008, fol. 1–81, A 3313–3422a) je prečítaný celý. Na Drive sú snímky
+001–133; sn. 134 sa zatiaľ nepodarilo stiahnuť.
 
 ### 11.1 fol. 11 (sn. 026–027), A 3345, Berlín 30. 7. 1870, „cito, offen“, J. No 1772
 
