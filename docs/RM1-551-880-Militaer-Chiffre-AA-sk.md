@@ -188,3 +188,12 @@ treba ešte nájsť samotné Kallove hlásenia (pravdepodobne RM 1, Marine-Minis
 fol. 1 (sn. 013), Madrid No 14, 1. 8. 1870: „Chiffr. mit No. 640“. Spolu s číslami 455
 (Jachmann), 381 (Londýn) a 265 (Bern) to potvrdzuje, že AA viedlo očíslované šifry pre
 jednotlivé misie a adresátov.
+
+## 10. RZ 201/6212 (31. 7. 1870) (29. 12. 2026)
+
+Zväzok je na Drive celý (179 snímok, bez medzier). Register (sn. 003–007) uvádza fol. 1–103
+a čísla A 3313–3457a. **Jachmann, Wilhelmshaven ani Schillig sa v ňom nevyskytujú.**
+Námorné položky:
+* A 3420 (fol. 11): telegram 31. 7. do Londýna, inštrukcia majorovi Roerdanszovi o nákupe
+  ovsa, sena a sucharov.
+* A 3442 (fol. 85): Marine-Ministerium 29. 7. odmieta kúpiť dve vojnové lode ponúknuté z Ameriky.
