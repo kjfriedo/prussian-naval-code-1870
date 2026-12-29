@@ -140,7 +140,8 @@ Jachmannove telegramy ani dešifráty z Wilhelmshavenu/Schilligu v nich **nie s�
   (= odpoveď z Londýna, RZ 201/6217 fol. 72, pozri § 6).
 
 Význam: 3. 8. 1870 Marine-Ministerium samo nemalo šifru na telegrafický styk so zahraničím,
-preto všetko išlo cez AA. Okrajové čísla „Chiff. 381“ (London) a „Chf. 455“ (Jachmann) sú
+preto všetko išlo cez AA. S § 2.1 (vlastná „dortige Chiffre“ pre styk s Jachmannom 21. 7.)
+to nie je v rozpore: chýbala šifra pre Londýn a Roerdansza, nie pre vlastné stanice. Okrajové čísla „Chiff. 381“ (London) a „Chf. 455“ (Jachmann) sú
 teda čísla šifier AA prideľovaných jednotlivým adresátom. Ďalší doklad tohto systému je
 fol. 70 (sn. 143, A 3551a, Bern 3. 8.): ceruzková poznámka, že Bern môže s hlavným stanom
 korešpondovať „mittelst der … Chiffre No. 265“.
