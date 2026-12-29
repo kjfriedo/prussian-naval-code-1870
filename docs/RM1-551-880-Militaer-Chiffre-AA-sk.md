@@ -60,3 +60,26 @@ Dešifrát AA odpísaný pre Marine-Ministerium:
   - register (sn. 3–12) som prečítal celý; obsah tvoria iba talianske záležitosti (Haug, Rasch, Gerazzi, Holstein, Angeli), Studemund a Bluntschli;
   - **námorníctvo, Jachmann ani A 3657 sa v ňom nevyskytujú**; čísla A preskakujú z 3532 (3. 8.) na 3963 (13. 8.).
 - **Záver:** séria „Geheime Akten“ (RZ 201/6346 ff.) Jachmannove telegramy neobsahuje. Patria do **netajnej** série „Akten betreffend den Krieg mit Frankreich“ (I.A.B.c Frankreich 70). V nej je A 3118 (25. 7.) v RZ 201/6206 = Bd. 10. A 3657 (5. 8.) teda bude v niektorom z nasledujúcich zväzkov **RZ 201/6207 ff.**; ich zipy na Drive nie sú. RZ 201/6348 (Geheime Akten Bd. 3, od 11. 9. 1870, 180 snímok) som tiež skontroloval: register sa týka iba Talianska (Nizza, Garibaldi, Haug, Rasch) a Chamborda, o námorníctve nič. RZ 201/6349–6353 už netreba.
+
+## 5. Séria „Akten betreffend den Krieg mit Frankreich 1870–1871“ (PA AA, 29. 12. 2026)
+Signatúry denných zväzkov (I.A.B.c Frankreich 70) podľa invenio PA AA, všetky s digitalizátom:
+
+| RZ 201 | Bd. | dátum |
+|---|---|---|
+| 6206 | 10 | 25. 7. 1870 (A 3118 = Jachmann → Bismarck) |
+| 6207 | 11 | 26. 7. |
+| 6208 | 12 | 27. 7. |
+| 6209 | 13 | 28. 7. |
+| 6210 | 14 | 29. 7. |
+| 6211 | 15 | 30. 7. |
+| 6212 | 16 | 31. 7. |
+| 6213 | 17 | 1.–2. 8. |
+| 6214 | 18 | 3. 8. |
+| 6215 | 19 | 4. 8. |
+| **6217** | **20** | **5. 8. (cieľ: A 3657)** |
+| 6218 | 21 | 6. 8. |
+| 6219–6255 | 22–58 | 7. 8. – 13. 10. 1870 |
+
+Digitalizát RZ 201/6217: id `2c5fb66e-360f-4582-8a48-605dac8721fd`, 138 snímok. Obrázky sú na `…/invenio/invenio-viewer/lixe/files/2c/5f/<id>/RZ_201_6217_NNN.jpg` (963 × 1558 px).
+- Register, sn. 3: čísla A 3604–3608 (Hamburg, Mainz, Kopenhagen, Petrohrad). A 3657 bude v ďalšej časti registra.
+- Server PA AA 29. 12. opakovane vracal 504 Gateway Timeout, preto prehliadka nebola dokončená.
