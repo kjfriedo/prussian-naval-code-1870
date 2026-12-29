@@ -243,7 +243,7 @@ Marine-Ministeriu, fol. 49).
 ## 12. RZ 201/6210 (29. 7. 1870): vznik linky „P. H. berichtet“ (29. 12. 2026)
 
 Register (sn. 002–013, fol. 1–156, A 3234–3380) je prečítaný celý. Jachmannove vlastné
-telegramy pre AA v ňom nie sú. Zväzok sa ešte dopĺňa, lebo prvé dávky nahrávania zlyhali.
+telegramy pre AA v ňom nie sú. Zväzok je na Drive celý (264 snímok).
 
 * **fol. 97–98 (A 3345, sn. ~175–177):** správa generálneho konzula Redlicha z Hamburgu z 28. 7.
   o zabezpečení správ z Helgolandu. Peter Volkers jun. na Helgolande; ako spojenie navrhuje
@@ -287,8 +287,8 @@ spravodajské položky (neotvorené):
 
 ## 14. RZ 201/6208 (27. 7. 1870): Volkers od 27. 7. a „Chiffre 1340“ pre Gibraltár (29. 12. 2026)
 
-Register (sn. 002–011, fol. 1–103, A 3024–3252c) je prečítaný celý. Zväzok sa ešte dosťahuje
-(zatiaľ 171 snímok). **Jachmann ani Wilhelmshaven sa v registri nevyskytujú.**
+Register (sn. 002–011, fol. 1–103, A 3024–3252c) je prečítaný celý. Zväzok je na Drive celý
+(171 snímok). **Jachmann ani Wilhelmshaven sa v registri nevyskytujú.**
 
 ### 14.1 Začiatok helgolandskej linky
 * **fol. 1 (sn. 012), A 3024, Berlín 27. 7. 1870, „vertraulich“, vlastnoručne pre landráta
@@ -323,8 +323,8 @@ Kodaň 25. 7., fol. 91).
 
 ## 15. RZ 201/6207 (26. 7. 1870) (29. 12. 2026)
 
-Register (sn. 002–013, fol. 1–130, A 2808–3193) je prečítaný celý; zväzok sa ešte dopĺňa
-(zatiaľ asi 222 snímok, na Drive 125). **Jachmann, Wilhelmshaven ani Schillig sa v registri
+Register (sn. 002–013, fol. 1–130, A 2808–3193) je prečítaný celý. Zväzok je na Drive celý
+(222 snímok). **Jachmann, Wilhelmshaven ani Schillig sa v registri
 nevyskytujú.** Námorné a spravodajské položky (neotvorené):
 
 * **A 3168 (fol. 70–73), Hamburg 26. 7.:** návrh dosadiť na Helgoland severonemeckého
