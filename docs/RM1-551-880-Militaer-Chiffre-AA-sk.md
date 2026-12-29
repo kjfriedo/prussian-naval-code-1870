@@ -156,8 +156,9 @@ korešpondovať „mittelst der … Chiffre No. 265“.
 
 ## 9. RZ 201/6213 (1.–2. 8. 1870): spravodajská linka konzul Kall → Wegener (Kiel) → Jachmann (29. 12. 2026)
 
-Zväzok stiahnutý z PA AA a uložený na Drive (snímky 001–226 hotové, zvyšok sa dosťahuje).
-Register: snímky 002–012 (sn. 010 ešte chýba).
+Zväzok je na Drive celý (239 snímok, bez medzier). Register (sn. 002–012, fol. 1–129) je
+prečítaný celý. Na strane 9 (sn. 010) je navyše A 3516 (fol. 116): Marine-Ministerium 2. 8.
+vracia kodanskú správu o získavaní vojnových správ cez konzula Kalla (k A 3465).
 
 ### 9.1 fol. 118 (sn. 222–223), A 3518, pr. 2. 8. 1870
 
