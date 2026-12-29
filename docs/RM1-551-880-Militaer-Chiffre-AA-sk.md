@@ -239,3 +239,27 @@ ani „K.“. Pri ďalšej revízii otvorených skupín na začiatku telegramov 
 A 3386 (Kodaň 29. 7., Telegr. No 10: dánska flotila berie uhlie, nakladá poľné delostrelectvo
 do Fredericie, fol. 19), A 3408 (Štokholm 27. 7.: vystrojovanie švédskych lodí, br. m. s. p. r.
 Marine-Ministeriu, fol. 49).
+
+## 12. RZ 201/6210 (29. 7. 1870): vznik linky „P. H. berichtet“ (29. 12. 2026)
+
+Register (sn. 002–013, fol. 1–156, A 3234–3380) je prečítaný celý. Jachmannove vlastné
+telegramy pre AA v ňom nie sú. Zväzok sa ešte dopĺňa, lebo prvé dávky nahrávania zlyhali.
+
+* **fol. 97–98 (A 3345, sn. ~175–177):** správa generálneho konzula Redlicha z Hamburgu z 28. 7.
+  o zabezpečení správ z Helgolandu. Peter Volkers jun. na Helgolande; ako spojenie navrhuje
+  člnom do Cuxhavenu (čln „Nordstern“, šiper Lüka Bock).
+* **fol. 99 (sn. 179), záznam Geh. Leg.-Rata Hepkeho z 28. 7. „Nachrichten-Wesen“ pre Thileho:**
+  * za generálny štáb správy preberá major v. Brandt;
+  * za Marine-Ministerium korvetný kapitán barón **von der Goltz**;
+  * okrajová poznámka z 30. 7.: telegramy z Husumu, Tönningu, Cuxhavenu a Bremerhavenu majú ísť
+    priamo Falkensteinovi, viceadmirálovi Jachmannovi a kontradmirálovi Heldtovi a začínať
+    sa slovami „P. H. berichtet“ (realizované obežníkom A 3345, RZ 201/6211 fol. 11, § 11).
+* **fol. 120 (A 3361):** Telegr. No 9 z Kodane 29. 7.: konzul Kall chce z Frederikshavnu
+  telegrafovať správy pre námorníctvo do Kielu na adresu súkromnej osoby; odpoveď 2. 8.
+  Oberpräsidentovi v Kieli (pozri § 9.1).
+* Ďalšie námorné položky (neotvorené): A 3323 (Štokholm 28. 7.: francúzska loď s uhlím pri
+  Visby, fol. 21), A 3326 (Stralsund/Marine-Ministerium 29. 7.: lodivodi, fol. 28–30), A 3353
+  (Štetín 27. 7.: dánski lodivodi pre francúzske lode, fol. 107–110), A 3362 (Marine-Ministerium
+  29. 7.: ponuka parníka „Holsatia“, fol. 121), A 3368a–d (Friedrichsort 28. 7.: zamínovanie
+  Kielskej zátoky; Kiel 28. 7.: šesť francúzskych vojnových lodí pri Helgolande; Hannover 28. 7.,
+  fol. 129–133).
