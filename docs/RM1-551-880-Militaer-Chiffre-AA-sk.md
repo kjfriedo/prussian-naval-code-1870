@@ -198,3 +198,44 @@ Námorné položky:
 * A 3420 (fol. 11): telegram 31. 7. do Londýna, inštrukcia majorovi Roerdanszovi o nákupe
   ovsa, sena a sucharov.
 * A 3442 (fol. 85): Marine-Ministerium 29. 7. odmieta kúpiť dve vojnové lode ponúknuté z Ameriky.
+
+## 11. RZ 201/6211 (30. 7. 1870): druhá spravodajská linka „P. H. berichtet“ (Helgoland) (29. 12. 2026)
+
+Register (sn. 002–008, fol. 1–81, A 3313–3422a) je prečítaný celý. Zväzok sa ešte dosťahuje
+(zatiaľ 133 snímok).
+
+### 11.1 fol. 11 (sn. 026–027), A 3345, Berlín 30. 7. 1870, „cito, offen“, J. No 1772
+
+Koncept obežníka AA (odoslaný 30. 7.) pre (1) generálneho guvernéra gen. Vogla von
+Falkensteina v Hannoveri, (2) **viceadmirála Jachmanna vo Wilhelmshavene**, (3) kontradmirála
+Heldta v Kieli, (4–5) landrátske úrady v Husume a Tönningu a (6) generálneho konzula Redlicha
+v Hamburgu. Obsah:
+
+* Generálny konzul Redlich angažoval na **Helgolande** spoľahlivého muža, **Petra Volkersa**.
+  Ten bude svoje pozorovania a správy podľa okolností telegraficky posielať cez landrátsky
+  úrad v Husume alebo Tönningu, prípadne cez vicekonzula v Bremerhavene alebo v Cuxhavene.
+  Tie ich odovzdajú AA a súčasne Jachmannovi a Heldtovi.
+* Jachmannovi: **„daß diese telegraphischen Depeschen als Eingang die Worte: ‚P. H. berichtet‘
+  tragen werden.“**
+* Úradom v Husume a Tönningu a cez Redlicha vicekonzulom v Bremerhavene a Cuxhavene:
+  telegramy s úvodom „P. H. berichtet“ hneď telegrafovať Falkensteinovi, Jachmannovi a Heldtovi.
+
+Súvisí s A 3543 (RZ 201/6214, Hamburg 2. 8.: Volkers dostal inštrukcie, fol. 54–57) a s
+A 3678 (RZ 201/6218 fol. 57, Jachmann 6. 8. o Karstenovi Friedrichsovi a Helgolande).
+
+### 11.2 Dve spravodajské linky k Jachmannovi (30. 7. – 3. 8. 1870)
+
+| linka | zdroj | trasa | označenie na začiatku telegramu |
+|---|---|---|---|
+| Helgoland | Peter Volkers (cez gen. konzula Redlicha) | Husum/Tönning, Bremerhaven/Cuxhaven → AA + Jachmann + Heldt | „P. H. berichtet“ |
+| Frederikshavn | konzul Kall | Kommerzienrat Wegener, Kiel → Marine-Ministerium + Jachmann | „K.“ |
+
+Pre RM 1/1887: telegram T1–T4 so začiatkom „P. H. berichtet“ alebo „K.“ by bol hlásenie jednej
+z týchto liniek, nie text AA. V kódovej knihe v5 zatiaľ nie je skupina pre „berichtet“, „P.“
+ani „K.“. Pri ďalšej revízii otvorených skupín na začiatku telegramov to treba overiť.
+
+### 11.3 Ďalšie námorné položky 6211 (neotvorené)
+
+A 3386 (Kodaň 29. 7., Telegr. No 10: dánska flotila berie uhlie, nakladá poľné delostrelectvo
+do Fredericie, fol. 19), A 3408 (Štokholm 27. 7.: vystrojovanie švédskych lodí, br. m. s. p. r.
+Marine-Ministeriu, fol. 49).
