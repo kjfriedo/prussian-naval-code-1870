@@ -103,3 +103,19 @@ Poradové číslo B. Nr. 1902.
 2. Jachmannov číselný kód je **šifra AA č. 455**, teda „Militär-Chiffre“ z 21. 7. Hypotéza o kóde AA je tým priamo podložená.
 3. Obsah nadväzuje na T3 (2. 8., Jachmann: Roerdansz, torpéda od Capt. Harvey) a na T4 (8. 8.). Odpoveď z Londýna prišla 5. 8. a AA ju ešte v ten deň poslalo Jachmannovi v šifre 455. Šifrový text tohto telegramu by bol u príjemcu (Wilhelmshaven) a nezachoval sa.
 4. **Ďalší krok:** v PA AA hľadať spis o šifrách AA s číslom 455 (Chiffre Nr. 455, okolo 1867–1870). Ide o súpis šifier alebo zoznam ich rozdelenia, napr. v RAV 237/194, 250/97 alebo 85/9.
+
+## 7. RZ 201/6218 (6. 8. 1870): originál dešifrátu A 3657 a druhé „Chf. 455“ (29. 12. 2026)
+Zväzok má 209 snímok. Register (sn. 2–9) uvádza na fol. 22 „Telegr. des Adm. Jachmann v. 5/8. Beklagt sich über das zu späte Eintreffen der an ihn gerichteten Meldungen und über deren Ungenauigkeit (Abschr. an Marineminist.)“ a k tomu „Antwort-Telegramm v. 6/8. Anfrage an Adm. Jachmann, ob Ausw. Amt ihm direkt telegraphieren soll“. Ďalšie Jachmannove položky: fol. 57 (A 3678, list zo 6. 8. o Karstenovi Friedrichsovi a Helgolande) a fol. 77 (telegram Jachmannovi zo 6. 8., „Vorstehendes mitgetheilt“).
+
+**Fol. 22 (sn. 40), A 3657 pr. 6. August 1870:** „Telegramm. Schillig, den 5. August 1870, 5 Uhr 45 Min. [Vorm.], Ankunft 10. Der Admiral Jachmann an das auswärtige Ministerium. *Entzifferung*. No. 4.“
+
+> Brown, London, sendet seine telegraphischen **. . . . .** zu spät. Ich erhalte heute die Meldung, daß vor 24 **. . . . .** ein großes Schiff Dover passirt. Dann hat es einen Vorsprung, den ich nicht einholen kann. Major Roerdansz meldet vom 31. Juli: Admiral Dieudonné in der Nordsee, aber nicht wo und mit wieviel Schiffen. Gute Nachrichten über den Feind sind für mich unerläßlich; über Admiral Bouet's Flotte müßten mir genaue Nachrichten vorliegen. gez. Jachmann.
+
+**Dva body namiesto slov.** Dešifrér AA nechal na dvoch miestach bodky. Tieto skupiny sa mu nepodarilo dešifrovať, pravdepodobne boli skomolené pri prenose. Kópia pre námorníctvo (RM 1/551/130) ich vyhladila („Telegramme … erhalte ich zu spät“). Prvá chýbajúca skupina je asi podstatné meno („Meldungen/Nachrichten“). Druhá nasleduje po čísle „24“, pravdepodobne „Stunden“. Rovnaký typ „24 + skupina“ je v T3 (14450 13158 249) a jeho rozbor zostáva otvorený.
+
+**Koncept odpovede na okraji:**
+
+> 1) Abschrift dem Marine-Ministerium.
+> 2) Jachmann, Wilhelmshaven. **Chf. 455** … Das Auswärtige Amt giebt jede bei ihm einlaufende Nachricht über feindliche Schiffe sofort dem Marineministerium. Sollen wir Ihnen direct telegraphiren? (Nr. 1912, zur Station d. 6/8 11.40 [?])
+
+**Záver:** „Chf. 455“ je doložené druhýkrát (fol. 72 RZ 201/6217 a fol. 22 RZ 201/6218). AA a Jachmann si 5.–6. 8. 1870 vymieňali telegramy v šifre č. 455. Skupina 455 na začiatku T2–T4 je teda označenie tejto šifry.
