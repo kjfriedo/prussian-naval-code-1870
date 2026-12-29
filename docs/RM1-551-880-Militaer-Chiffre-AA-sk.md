@@ -263,3 +263,24 @@ telegramy pre AA v ňom nie sú. Zväzok sa ešte dopĺňa, lebo prvé dávky na
   29. 7.: ponuka parníka „Holsatia“, fol. 121), A 3368a–d (Friedrichsort 28. 7.: zamínovanie
   Kielskej zátoky; Kiel 28. 7.: šesť francúzskych vojnových lodí pri Helgolande; Hannover 28. 7.,
   fol. 129–133).
+
+## 13. RZ 201/6209 (28. 7. 1870) (29. 12. 2026)
+
+Zväzok je na Drive celý (228 snímok). Register (sn. 002–012, fol. 1–140, A 3209–3317c) je
+prečítaný celý. **Jachmann, Wilhelmshaven ani Schillig sa v ňom nevyskytujú.** Námorné a
+spravodajské položky (neotvorené):
+
+* A 3231a (fol. 76): telegram z Wyku 27. 7.: francúzske vojnové lode na dohľad pri Amrume.
+* A 3287 (fol. 88): telegram z Cuxhavenu 28. 7.: v Norderelbe sa majú zdržiavať tri neznáme
+  delové člny (odpis Marine-Ministeriu).
+* **A 3297 (fol. 105–106): telegram z Cuxhavenu 28. 7.: pri Helgolande krížujú nepriateľské lode;
+  helgolandskí lodivodi nepôjdu na nepriateľské lode; „Volkers wird Beobachtungen fortsetzen
+  und Wichtiges sofort melden“** (odpis Marine-Ministeriu). Najstaršia doteraz zistená zmienka
+  o Volkersovi, deň pred Redlichovou správou (A 3345, § 12).
+* A 3296 (fol. 104): Londýn 28. 7., Telegr. No 111: hamburský parník „Holsatia“ sa odporúča
+  na kúpu (odpis Marine-Ministeriu; pozri A 3362, § 12).
+* A 3293/3293a, 3302, 3315 (fol. 96–97, 111, 132–133): Kodaň a Štokholm 28. 7.: francúzska
+  eskadra preplávala okolo Skagenu (odpisy Moltkemu a Marine-Ministeriu).
+* A 3275 (fol. 65): Washington 28. 7., Telegr. No 9: ponuka kúpy dvoch skrutkových parníkov
+  americkej vlády (odpis Marine-Ministeriu; odmietnutie A 3442, § 10).
+* A 3284 (fol. 82–84): Londýn 22. 7.: firma Heinke ponúka potápačské prístroje (br. m. Marine-Ministeriu).
